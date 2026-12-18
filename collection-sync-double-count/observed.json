@@ -1,0 +1,666 @@
+[
+  {
+    "symbol": "0700:XHKG",
+    "alias": "0700.HK",
+    "scenario": "tag-edit",
+    "pushes": [
+      {
+        "revision": 4,
+        "lots": [
+          [
+            "0700:XHKG",
+            10
+          ],
+          [
+            "0700:XHKG",
+            5
+          ]
+        ],
+        "total": 15,
+        "receipts": 0,
+        "tags": [
+          "local-tag"
+        ]
+      },
+      {
+        "revision": 6,
+        "lots": [
+          [
+            "0700:XHKG",
+            10
+          ],
+          [
+            "0700:XHKG",
+            5
+          ],
+          [
+            "0700:XHKG",
+            5
+          ]
+        ],
+        "total": 20,
+        "receipts": 1,
+        "tags": [
+          "local-tag"
+        ]
+      }
+    ],
+    "rounds": [
+      {
+        "input": {
+          "lots": [
+            [
+              "0700:XHKG",
+              10
+            ],
+            [
+              "0700:XHKG",
+              5
+            ]
+          ],
+          "total": 15,
+          "receipts": 1,
+          "tags": []
+        },
+        "phase": "synced",
+        "baselineSaved": true,
+        "local": {
+          "lots": [
+            [
+              "0700:XHKG",
+              10
+            ],
+            [
+              "0700:XHKG",
+              5
+            ]
+          ],
+          "total": 15,
+          "receipts": 0,
+          "tags": [
+            "local-tag"
+          ]
+        },
+        "cloud": {
+          "lots": [
+            [
+              "0700:XHKG",
+              10
+            ],
+            [
+              "0700:XHKG",
+              5
+            ]
+          ],
+          "total": 15,
+          "receipts": 0,
+          "tags": [
+            "local-tag"
+          ]
+        }
+      },
+      {
+        "input": {
+          "lots": [
+            [
+              "0700.HK",
+              5
+            ]
+          ],
+          "total": 5,
+          "receipts": 0,
+          "tags": []
+        },
+        "phase": "synced",
+        "baselineSaved": true,
+        "local": {
+          "lots": [
+            [
+              "0700:XHKG",
+              10
+            ],
+            [
+              "0700:XHKG",
+              5
+            ],
+            [
+              "0700:XHKG",
+              5
+            ]
+          ],
+          "total": 20,
+          "receipts": 1,
+          "tags": [
+            "local-tag"
+          ]
+        },
+        "cloud": {
+          "lots": [
+            [
+              "0700:XHKG",
+              10
+            ],
+            [
+              "0700:XHKG",
+              5
+            ],
+            [
+              "0700:XHKG",
+              5
+            ]
+          ],
+          "total": 20,
+          "receipts": 1,
+          "tags": [
+            "local-tag"
+          ]
+        }
+      }
+    ],
+    "disk": {
+      "lots": [
+        [
+          "0700:XHKG",
+          10
+        ],
+        [
+          "0700:XHKG",
+          5
+        ],
+        [
+          "0700:XHKG",
+          5
+        ]
+      ],
+      "total": 20,
+      "receipts": 1,
+      "tags": [
+        "local-tag"
+      ]
+    },
+    "expected": 15
+  },
+  {
+    "symbol": "600519:XSHG",
+    "alias": "600519.SS",
+    "scenario": "tag-edit",
+    "pushes": [
+      {
+        "revision": 4,
+        "lots": [
+          [
+            "600519:XSHG",
+            10
+          ],
+          [
+            "600519:XSHG",
+            5
+          ]
+        ],
+        "total": 15,
+        "receipts": 0,
+        "tags": [
+          "local-tag"
+        ]
+      },
+      {
+        "revision": 6,
+        "lots": [
+          [
+            "600519:XSHG",
+            10
+          ],
+          [
+            "600519:XSHG",
+            5
+          ],
+          [
+            "600519:XSHG",
+            5
+          ]
+        ],
+        "total": 20,
+        "receipts": 1,
+        "tags": [
+          "local-tag"
+        ]
+      }
+    ],
+    "rounds": [
+      {
+        "input": {
+          "lots": [
+            [
+              "600519:XSHG",
+              10
+            ],
+            [
+              "600519:XSHG",
+              5
+            ]
+          ],
+          "total": 15,
+          "receipts": 1,
+          "tags": []
+        },
+        "phase": "synced",
+        "baselineSaved": true,
+        "local": {
+          "lots": [
+            [
+              "600519:XSHG",
+              10
+            ],
+            [
+              "600519:XSHG",
+              5
+            ]
+          ],
+          "total": 15,
+          "receipts": 0,
+          "tags": [
+            "local-tag"
+          ]
+        },
+        "cloud": {
+          "lots": [
+            [
+              "600519:XSHG",
+              10
+            ],
+            [
+              "600519:XSHG",
+              5
+            ]
+          ],
+          "total": 15,
+          "receipts": 0,
+          "tags": [
+            "local-tag"
+          ]
+        }
+      },
+      {
+        "input": {
+          "lots": [
+            [
+              "600519.SS",
+              5
+            ]
+          ],
+          "total": 5,
+          "receipts": 0,
+          "tags": []
+        },
+        "phase": "synced",
+        "baselineSaved": true,
+        "local": {
+          "lots": [
+            [
+              "600519:XSHG",
+              10
+            ],
+            [
+              "600519:XSHG",
+              5
+            ],
+            [
+              "600519:XSHG",
+              5
+            ]
+          ],
+          "total": 20,
+          "receipts": 1,
+          "tags": [
+            "local-tag"
+          ]
+        },
+        "cloud": {
+          "lots": [
+            [
+              "600519:XSHG",
+              10
+            ],
+            [
+              "600519:XSHG",
+              5
+            ],
+            [
+              "600519:XSHG",
+              5
+            ]
+          ],
+          "total": 20,
+          "receipts": 1,
+          "tags": [
+            "local-tag"
+          ]
+        }
+      }
+    ],
+    "disk": {
+      "lots": [
+        [
+          "600519:XSHG",
+          10
+        ],
+        [
+          "600519:XSHG",
+          5
+        ],
+        [
+          "600519:XSHG",
+          5
+        ]
+      ],
+      "total": 20,
+      "receipts": 1,
+      "tags": [
+        "local-tag"
+      ]
+    },
+    "expected": 15
+  },
+  {
+    "symbol": "0700:XHKG",
+    "alias": "0700.HK",
+    "scenario": "unchanged",
+    "pushes": [
+      {
+        "revision": 4,
+        "lots": [
+          [
+            "0700:XHKG",
+            10
+          ],
+          [
+            "0700:XHKG",
+            5
+          ]
+        ],
+        "total": 15,
+        "receipts": 1,
+        "tags": []
+      },
+      {
+        "revision": 6,
+        "lots": [
+          [
+            "0700:XHKG",
+            10
+          ],
+          [
+            "0700:XHKG",
+            5
+          ]
+        ],
+        "total": 15,
+        "receipts": 1,
+        "tags": []
+      }
+    ],
+    "rounds": [
+      {
+        "input": {
+          "lots": [
+            [
+              "0700:XHKG",
+              10
+            ],
+            [
+              "0700:XHKG",
+              5
+            ]
+          ],
+          "total": 15,
+          "receipts": 1,
+          "tags": []
+        },
+        "phase": "synced",
+        "baselineSaved": true,
+        "local": {
+          "lots": [
+            [
+              "0700:XHKG",
+              10
+            ],
+            [
+              "0700:XHKG",
+              5
+            ]
+          ],
+          "total": 15,
+          "receipts": 1,
+          "tags": []
+        },
+        "cloud": {
+          "lots": [
+            [
+              "0700:XHKG",
+              10
+            ],
+            [
+              "0700:XHKG",
+              5
+            ]
+          ],
+          "total": 15,
+          "receipts": 1,
+          "tags": []
+        }
+      },
+      {
+        "input": {
+          "lots": [
+            [
+              "0700.HK",
+              5
+            ]
+          ],
+          "total": 5,
+          "receipts": 0,
+          "tags": []
+        },
+        "phase": "synced",
+        "baselineSaved": true,
+        "local": {
+          "lots": [
+            [
+              "0700:XHKG",
+              10
+            ],
+            [
+              "0700:XHKG",
+              5
+            ]
+          ],
+          "total": 15,
+          "receipts": 1,
+          "tags": []
+        },
+        "cloud": {
+          "lots": [
+            [
+              "0700:XHKG",
+              10
+            ],
+            [
+              "0700:XHKG",
+              5
+            ]
+          ],
+          "total": 15,
+          "receipts": 1,
+          "tags": []
+        }
+      }
+    ],
+    "disk": {
+      "lots": [
+        [
+          "0700:XHKG",
+          10
+        ],
+        [
+          "0700:XHKG",
+          5
+        ]
+      ],
+      "total": 15,
+      "receipts": 1,
+      "tags": []
+    },
+    "expected": 15
+  },
+  {
+    "symbol": "600519:XSHG",
+    "alias": "600519.SS",
+    "scenario": "unchanged",
+    "pushes": [
+      {
+        "revision": 4,
+        "lots": [
+          [
+            "600519:XSHG",
+            10
+          ],
+          [
+            "600519:XSHG",
+            5
+          ]
+        ],
+        "total": 15,
+        "receipts": 1,
+        "tags": []
+      },
+      {
+        "revision": 6,
+        "lots": [
+          [
+            "600519:XSHG",
+            10
+          ],
+          [
+            "600519:XSHG",
+            5
+          ]
+        ],
+        "total": 15,
+        "receipts": 1,
+        "tags": []
+      }
+    ],
+    "rounds": [
+      {
+        "input": {
+          "lots": [
+            [
+              "600519:XSHG",
+              10
+            ],
+            [
+              "600519:XSHG",
+              5
+            ]
+          ],
+          "total": 15,
+          "receipts": 1,
+          "tags": []
+        },
+        "phase": "synced",
+        "baselineSaved": true,
+        "local": {
+          "lots": [
+            [
+              "600519:XSHG",
+              10
+            ],
+            [
+              "600519:XSHG",
+              5
+            ]
+          ],
+          "total": 15,
+          "receipts": 1,
+          "tags": []
+        },
+        "cloud": {
+          "lots": [
+            [
+              "600519:XSHG",
+              10
+            ],
+            [
+              "600519:XSHG",
+              5
+            ]
+          ],
+          "total": 15,
+          "receipts": 1,
+          "tags": []
+        }
+      },
+      {
+        "input": {
+          "lots": [
+            [
+              "600519.SS",
+              5
+            ]
+          ],
+          "total": 5,
+          "receipts": 0,
+          "tags": []
+        },
+        "phase": "synced",
+        "baselineSaved": true,
+        "local": {
+          "lots": [
+            [
+              "600519:XSHG",
+              10
+            ],
+            [
+              "600519:XSHG",
+              5
+            ]
+          ],
+          "total": 15,
+          "receipts": 1,
+          "tags": []
+        },
+        "cloud": {
+          "lots": [
+            [
+              "600519:XSHG",
+              10
+            ],
+            [
+              "600519:XSHG",
+              5
+            ]
+          ],
+          "total": 15,
+          "receipts": 1,
+          "tags": []
+        }
+      }
+    ],
+    "disk": {
+      "lots": [
+        [
+          "600519:XSHG",
+          10
+        ],
+        [
+          "600519:XSHG",
+          5
+        ]
+      ],
+      "total": 15,
+      "receipts": 1,
+      "tags": []
+    },
+    "expected": 15
+  }
+]
