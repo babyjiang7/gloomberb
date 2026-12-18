@@ -1,0 +1,532 @@
+{
+  "commits": {
+    "main": "09d17e262452bceb14ae8935544ac971866e97cc",
+    "release": "b77e5da3710620b21af1489ca06e0e79027e550b"
+  },
+  "captures": [
+    {
+      "build": "main",
+      "at": "2026-12-18T12:06:02.200668+08:00",
+      "args": [
+        "fn",
+        "DVD",
+        "600941.SS",
+        "--json",
+        "--refresh"
+      ],
+      "rows": [
+        {
+          "key": "2026-09-30T00:00:00.000Z:0",
+          "exDate": "2026-09-30",
+          "amount": 2.51,
+          "currency": "CNY",
+          "source": "HKEXnews",
+          "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0814/2026081400069.pdf",
+          "recordDate": null,
+          "paymentDate": null,
+          "declarationDate": null,
+          "type": "cash",
+          "formType": "Interim (Semi-annual)"
+        },
+        {
+          "key": "2026-06-05T00:00:00.000Z:1",
+          "exDate": "2026-06-05",
+          "amount": 2.2012,
+          "currency": "CNY",
+          "recordDate": null,
+          "paymentDate": null,
+          "declarationDate": null,
+          "type": "cash"
+        }
+      ]
+    },
+    {
+      "build": "main",
+      "at": "2026-12-18T12:06:05.356581+08:00",
+      "args": [
+        "events",
+        "600941.SS",
+        "--json",
+        "--refresh"
+      ],
+      "rows": [
+        {
+          "exDate": "2026-06-05",
+          "amount": 2.2012
+        },
+        {
+          "exDate": "2026-09-30",
+          "amount": 2.51,
+          "parts": [
+            {
+              "amount": 2.51,
+              "special": false,
+              "type": "Interim (Semi-annual)",
+              "form": {
+                "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0814/2026081400069.pdf",
+                "publishedOn": "2026-08-14"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "build": "main",
+      "at": "2026-12-18T12:06:03.104141+08:00",
+      "args": [
+        "fn",
+        "DVD",
+        "0941.HK",
+        "--json",
+        "--refresh"
+      ],
+      "rows": [
+        {
+          "key": "2026-08-25T00:00:00.000Z:0",
+          "exDate": "2026-08-25",
+          "amount": 2.9003,
+          "currency": "HKD",
+          "source": "HKEXnews",
+          "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0814/2026081400069.pdf",
+          "recordDate": "2026-08-31T00:00:00.000Z",
+          "paymentDate": "2026-09-30T00:00:00.000Z",
+          "declarationDate": null,
+          "type": "cash",
+          "formType": "Interim (Semi-annual)"
+        },
+        {
+          "key": "2026-06-05T00:00:00.000Z:1",
+          "exDate": "2026-06-05",
+          "amount": 2.52,
+          "currency": "HKD",
+          "source": "HKEXnews",
+          "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0326/2026032600488.pdf",
+          "recordDate": "2026-06-11T00:00:00.000Z",
+          "paymentDate": "2026-06-24T00:00:00.000Z",
+          "declarationDate": null,
+          "type": "cash",
+          "formType": "Final"
+        }
+      ]
+    },
+    {
+      "build": "main",
+      "at": "2026-12-18T12:06:06.565094+08:00",
+      "args": [
+        "events",
+        "0941.HK",
+        "--json",
+        "--refresh"
+      ],
+      "rows": [
+        {
+          "exDate": "2026-06-05",
+          "amount": 2.52,
+          "payDate": "2026-06-24",
+          "recordDate": "2026-06-11",
+          "parts": [
+            {
+              "amount": 2.52,
+              "special": false,
+              "type": "Final",
+              "form": {
+                "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0326/2026032600488.pdf",
+                "publishedOn": "2026-03-26"
+              }
+            }
+          ]
+        },
+        {
+          "exDate": "2026-08-25",
+          "amount": 2.9003,
+          "payDate": "2026-09-30",
+          "recordDate": "2026-08-31",
+          "parts": [
+            {
+              "amount": 2.9003,
+              "special": false,
+              "type": "Interim (Semi-annual)",
+              "form": {
+                "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0814/2026081400069.pdf",
+                "publishedOn": "2026-08-14"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "build": "main",
+      "at": "2026-12-18T12:06:09.582544+08:00",
+      "args": [
+        "fn",
+        "DVD",
+        "601398.SS",
+        "--json",
+        "--refresh"
+      ],
+      "rows": [
+        {
+          "key": "2026-10-21T00:00:00.000Z:0",
+          "exDate": "2026-10-21",
+          "amount": 0.1511,
+          "currency": "CNY",
+          "source": "HKEXnews",
+          "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1021/2026102100021.pdf",
+          "recordDate": "2026-10-20T00:00:00.000Z",
+          "paymentDate": "2026-10-21T00:00:00.000Z",
+          "declarationDate": null,
+          "type": "cash",
+          "formType": "Interim (Semi-annual)"
+        }
+      ]
+    },
+    {
+      "build": "main",
+      "at": "2026-12-18T12:06:12.396589+08:00",
+      "args": [
+        "events",
+        "601398.SS",
+        "--json",
+        "--refresh"
+      ],
+      "rows": [
+        {
+          "exDate": "2026-10-21",
+          "amount": 0.1511,
+          "payDate": "2026-10-21",
+          "recordDate": "2026-10-20",
+          "parts": [
+            {
+              "amount": 0.1511,
+              "special": false,
+              "type": "Interim (Semi-annual)",
+              "form": {
+                "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1021/2026102100021.pdf",
+                "publishedOn": "2026-10-21"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "build": "main",
+      "at": "2026-12-18T12:06:11.354874+08:00",
+      "args": [
+        "fn",
+        "DVD",
+        "300750.SZ",
+        "--json",
+        "--refresh"
+      ],
+      "rows": [
+        {
+          "key": "2026-08-10T00:00:00.000Z:0",
+          "exDate": "2026-08-10",
+          "amount": 1.411,
+          "currency": "CNY",
+          "source": "HKEXnews",
+          "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0726/2026072600019.pdf",
+          "recordDate": "2026-08-07T00:00:00.000Z",
+          "paymentDate": "2026-08-10T00:00:00.000Z",
+          "declarationDate": null,
+          "type": "cash",
+          "formType": "Interim (Semi-annual)"
+        }
+      ]
+    },
+    {
+      "build": "main",
+      "at": "2026-12-18T12:06:14.525430+08:00",
+      "args": [
+        "events",
+        "300750.SZ",
+        "--json",
+        "--refresh"
+      ],
+      "rows": [
+        {
+          "exDate": "2026-08-10",
+          "amount": 1.411,
+          "payDate": "2026-08-10",
+          "recordDate": "2026-08-07",
+          "parts": [
+            {
+              "amount": 1.411,
+              "special": false,
+              "type": "Interim (Semi-annual)",
+              "form": {
+                "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0726/2026072600019.pdf",
+                "publishedOn": "2026-07-26"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "build": "release",
+      "at": "2026-12-18T12:06:15.350448+08:00",
+      "args": [
+        "fn",
+        "DVD",
+        "600941.SS",
+        "--json",
+        "--refresh"
+      ],
+      "rows": [
+        {
+          "key": "2026-09-30T00:00:00.000Z:0",
+          "exDate": "2026-09-30",
+          "amount": 2.51,
+          "currency": "CNY",
+          "source": "HKEXnews",
+          "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0814/2026081400069.pdf",
+          "recordDate": null,
+          "paymentDate": null,
+          "declarationDate": null,
+          "type": "cash",
+          "formType": "Interim (Semi-annual)"
+        },
+        {
+          "key": "2026-06-05T00:00:00.000Z:1",
+          "exDate": "2026-06-05",
+          "amount": 2.2012,
+          "currency": "CNY",
+          "recordDate": null,
+          "paymentDate": null,
+          "declarationDate": null,
+          "type": "cash"
+        }
+      ]
+    },
+    {
+      "build": "release",
+      "at": "2026-12-18T12:06:16.286405+08:00",
+      "args": [
+        "events",
+        "600941.SS",
+        "--json",
+        "--refresh"
+      ],
+      "rows": [
+        {
+          "exDate": "2026-06-05",
+          "amount": 2.2012
+        },
+        {
+          "exDate": "2026-09-30",
+          "amount": 2.51,
+          "parts": [
+            {
+              "amount": 2.51,
+              "special": false,
+              "type": "Interim (Semi-annual)",
+              "form": {
+                "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0814/2026081400069.pdf",
+                "publishedOn": "2026-08-14"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "build": "release",
+      "at": "2026-12-18T12:06:17.629401+08:00",
+      "args": [
+        "fn",
+        "DVD",
+        "0941.HK",
+        "--json",
+        "--refresh"
+      ],
+      "rows": [
+        {
+          "key": "2026-08-25T00:00:00.000Z:0",
+          "exDate": "2026-08-25",
+          "amount": 2.9003,
+          "currency": "HKD",
+          "source": "HKEXnews",
+          "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0814/2026081400069.pdf",
+          "recordDate": "2026-08-31T00:00:00.000Z",
+          "paymentDate": "2026-09-30T00:00:00.000Z",
+          "declarationDate": null,
+          "type": "cash",
+          "formType": "Interim (Semi-annual)"
+        },
+        {
+          "key": "2026-06-05T00:00:00.000Z:1",
+          "exDate": "2026-06-05",
+          "amount": 2.52,
+          "currency": "HKD",
+          "source": "HKEXnews",
+          "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0326/2026032600488.pdf",
+          "recordDate": "2026-06-11T00:00:00.000Z",
+          "paymentDate": "2026-06-24T00:00:00.000Z",
+          "declarationDate": null,
+          "type": "cash",
+          "formType": "Final"
+        }
+      ]
+    },
+    {
+      "build": "release",
+      "at": "2026-12-18T12:06:19.335318+08:00",
+      "args": [
+        "events",
+        "0941.HK",
+        "--json",
+        "--refresh"
+      ],
+      "rows": [
+        {
+          "exDate": "2026-06-05",
+          "amount": 2.52,
+          "payDate": "2026-06-24",
+          "recordDate": "2026-06-11",
+          "parts": [
+            {
+              "amount": 2.52,
+              "special": false,
+              "type": "Final",
+              "form": {
+                "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0326/2026032600488.pdf",
+                "publishedOn": "2026-03-26"
+              }
+            }
+          ]
+        },
+        {
+          "exDate": "2026-08-25",
+          "amount": 2.9003,
+          "payDate": "2026-09-30",
+          "recordDate": "2026-08-31",
+          "parts": [
+            {
+              "amount": 2.9003,
+              "special": false,
+              "type": "Interim (Semi-annual)",
+              "form": {
+                "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0814/2026081400069.pdf",
+                "publishedOn": "2026-08-14"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "build": "release",
+      "at": "2026-12-18T12:06:22.425135+08:00",
+      "args": [
+        "fn",
+        "DVD",
+        "601398.SS",
+        "--json",
+        "--refresh"
+      ],
+      "rows": [
+        {
+          "key": "2026-10-21T00:00:00.000Z:0",
+          "exDate": "2026-10-21",
+          "amount": 0.1511,
+          "currency": "CNY",
+          "source": "HKEXnews",
+          "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1021/2026102100021.pdf",
+          "recordDate": "2026-10-20T00:00:00.000Z",
+          "paymentDate": "2026-10-21T00:00:00.000Z",
+          "declarationDate": null,
+          "type": "cash",
+          "formType": "Interim (Semi-annual)"
+        }
+      ]
+    },
+    {
+      "build": "release",
+      "at": "2026-12-18T12:06:24.233115+08:00",
+      "args": [
+        "events",
+        "601398.SS",
+        "--json",
+        "--refresh"
+      ],
+      "rows": [
+        {
+          "exDate": "2026-10-21",
+          "amount": 0.1511,
+          "payDate": "2026-10-21",
+          "recordDate": "2026-10-20",
+          "parts": [
+            {
+              "amount": 0.1511,
+              "special": false,
+              "type": "Interim (Semi-annual)",
+              "form": {
+                "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1021/2026102100021.pdf",
+                "publishedOn": "2026-10-21"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "build": "release",
+      "at": "2026-12-18T12:06:24.452409+08:00",
+      "args": [
+        "fn",
+        "DVD",
+        "300750.SZ",
+        "--json",
+        "--refresh"
+      ],
+      "rows": [
+        {
+          "key": "2026-08-10T00:00:00.000Z:0",
+          "exDate": "2026-08-10",
+          "amount": 1.411,
+          "currency": "CNY",
+          "source": "HKEXnews",
+          "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0726/2026072600019.pdf",
+          "recordDate": "2026-08-07T00:00:00.000Z",
+          "paymentDate": "2026-08-10T00:00:00.000Z",
+          "declarationDate": null,
+          "type": "cash",
+          "formType": "Interim (Semi-annual)"
+        }
+      ]
+    },
+    {
+      "build": "release",
+      "at": "2026-12-18T12:06:27.542690+08:00",
+      "args": [
+        "events",
+        "300750.SZ",
+        "--json",
+        "--refresh"
+      ],
+      "rows": [
+        {
+          "exDate": "2026-08-10",
+          "amount": 1.411,
+          "payDate": "2026-08-10",
+          "recordDate": "2026-08-07",
+          "parts": [
+            {
+              "amount": 1.411,
+              "special": false,
+              "type": "Interim (Semi-annual)",
+              "form": {
+                "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0726/2026072600019.pdf",
+                "publishedOn": "2026-07-26"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

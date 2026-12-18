@@ -1,0 +1,26 @@
+{
+  "at": "2026-12-18T04:07:09.224Z",
+  "path": "/market/corporate-actions",
+  "dividends": [
+    {
+      "exDate": "2026-06-05",
+      "amount": 2.2012
+    },
+    {
+      "exDate": "2026-09-30",
+      "amount": 2.51,
+      "parts": [
+        {
+          "amount": 2.51,
+          "special": false,
+          "type": "Interim (Semi-annual)",
+          "form": {
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0814/2026081400069.pdf",
+            "publishedOn": "2026-08-14"
+          }
+        }
+      ]
+    }
+  ],
+  "symbol": "600941.SS"
+}

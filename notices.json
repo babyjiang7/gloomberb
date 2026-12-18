@@ -1,0 +1,56 @@
+[
+  {
+    "symbol": "0941.HK",
+    "ex": "2026-08-25",
+    "record": "2026-08-31",
+    "pay": "2026-09-30",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0814/2026081400069.pdf",
+    "sha256": "ae2b76abb0c668e33118103944bfc4f96160b772551b08828b8c724c3dd9a34d",
+    "page": "1"
+  },
+  {
+    "symbol": "0941.HK",
+    "ex": "2026-06-05",
+    "record": "2026-06-11",
+    "pay": "2026-06-24",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0326/2026032600488.pdf",
+    "sha256": "22b4da23cf996ffcb35dbe476afeb751bfb2896340df661c30da7c88581f654b",
+    "page": "1"
+  },
+  {
+    "symbol": "300750.SZ",
+    "ex": "2026-08-10",
+    "record": "2026-08-07",
+    "pay": "2026-08-10",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-08-04/1225456175.PDF",
+    "sha256": "42196742c9fc92cceeb9ec23246c2cd7855189235e801908ee89b3a08cc94c59",
+    "page": "1"
+  },
+  {
+    "symbol": "600941.SS",
+    "ex": "2026-06-05",
+    "record": "2026-06-04",
+    "pay": "2026-06-05",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-05-29/1225336294.PDF",
+    "sha256": "ed2740e946e67efbb82f0ce601fe16e946424d82a574184c342eb5f47793dc14",
+    "page": "1–2"
+  },
+  {
+    "symbol": "600941.SS",
+    "ex": "2026-09-30",
+    "record": "2026-09-29",
+    "pay": "2026-09-30",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-09-21/1225573518.PDF",
+    "sha256": "26e900128123eb18c6e725c2de075313a05379401c798651bf1ed63579ba5d2a",
+    "page": "1"
+  },
+  {
+    "symbol": "601398.SS",
+    "ex": "2026-10-21",
+    "record": "2026-10-20",
+    "pay": "2026-10-21",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225604972.PDF",
+    "sha256": "85dd2d66ef1f79f415faf858d8536151b1fdcda330340eb9eb950dbcb8f4880e",
+    "page": "1"
+  }
+]
