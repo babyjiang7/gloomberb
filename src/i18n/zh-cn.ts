@@ -9753,7 +9753,4 @@ export const zhCN: Record<string, string> = {
   "quote-monitor:PM": "盘前",
   "quote-monitor:AH": "盘后",
   "quote-monitor:ON": "夜盘",
-  "quote-monitor:PM mid": "盘前·中",
-  "quote-monitor:AH mid": "盘后·中",
-  "quote-monitor:ON mid": "夜盘·中",
 };

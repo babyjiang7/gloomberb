@@ -84,12 +84,13 @@ const DESKTOP_DETAIL_CHAR_PX = 12 * 0.6;
  */
 function extendedLineParts(
   extended: ExtendedSessionDisplay,
-  shortLabel: string,
   priceText: string,
   times: readonly (string | null | undefined)[],
   fits: (text: string) => boolean,
 ): { label: string; figures: string; dated: boolean } | null {
-  const labels = [extendedSessionLineLabel(extended, t), shortLabel];
+  // 盘后 is two cells wider than AH: where only the letters leave room for the print's time, the time stays.
+  const mark = EXTENDED_SESSION_MARKS[extended.session];
+  const labels = [extendedSessionLineLabel(extended, t), monitorText(mark), mark];
   const figures = `${priceText} ${formatPercentRaw(extended.changePercent)}`;
   const uniqueTimes = [...new Set(times.filter((value): value is string => !!value))];
   const candidates = [
@@ -229,8 +230,6 @@ export function QuoteMonitorCard({
   // after-hours print is its own line, measured from that close, as on the Overview.
   const display = getRegularSessionDisplay(quote);
   const extended = getExtendedSessionDisplay(quote);
-  const mark = extended ? EXTENDED_SESSION_MARKS[extended.session] : "";
-  const shortLabel = simplified && extended ? monitorText(extended.mark ? `${mark} mid` : mark) : mark;
   // Once the close is in, a tick moves only the extended print, so only that line flashes.
   const headlineHolds = getCompletedRegularSessionDisplay(quote) != null;
   const quoteStatus = resolveQuoteStatus(quoteEntry, symbol, quote);
@@ -273,7 +272,7 @@ export function QuoteMonitorCard({
   const extendedTimes = [extendedTime, extendedClock];
   const extendedPriceText = extended ? formatMarketPriceWithCurrency(extended.price, currency, priceOptions) : "";
   const besideParts = display && extended
-    ? extendedLineParts(extended, shortLabel, extendedPriceText, extendedTimes, (text) => displayWidth(text) <= extendedRoom)
+    ? extendedLineParts(extended, extendedPriceText, extendedTimes, (text) => displayWidth(text) <= extendedRoom)
     : null;
   const sparklineRange = resolvePriceSparklineRange(priceHistory, chartPeriod);
   // A price in 32nds already has a hyphen (104-16½), so its range reads "to".
@@ -297,7 +296,7 @@ export function QuoteMonitorCard({
   // time, where the card has one more to spare: `AH Sat 00:34 UTC $70.60 +1.35%` under `CLOSED · Fri 21:00 UTC`.
   const rowParts = !nativePaneChrome && display && extended && extendedTimes.some(Boolean) && !besideParts?.dated
     && height >= terminalRowsUsed + (showTerminalSessionAsOf ? 1 : 0) + 1
-    ? extendedLineParts(extended, shortLabel, extendedPriceText, extendedTimes, (text) => displayWidth(text) <= width - 2)
+    ? extendedLineParts(extended, extendedPriceText, extendedTimes, (text) => displayWidth(text) <= width - 2)
     : null;
   const extendedRowParts = rowParts?.dated ? rowParts : null;
   const extendedParts = extendedRowParts ? null : besideParts;
@@ -306,7 +305,7 @@ export function QuoteMonitorCard({
   const appendedExtended = sessionAsOf && extended && extendedParts && !extendedParts.dated
     ? [extendedTime, extendedClock]
         .filter((value): value is string => !!value)
-        .map((stamp) => `${sessionAsOf} · ${shortLabel} ${stamp}`)
+        .map((stamp) => `${sessionAsOf} · ${monitorText(EXTENDED_SESSION_MARKS[extended.session])} ${stamp}`)
         .find((line) => displayWidth(line) <= sessionRoom)
     : null;
   const sessionAsOfLine = appendedExtended ?? sessionAsOf;
