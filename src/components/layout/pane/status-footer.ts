@@ -87,8 +87,6 @@ export function usePaneStatusFooter({
   registrationId,
   loading = false,
   error,
-  reportError = error,
-  literalError,
   emptyResult = false,
   stale = false,
   info = EMPTY_STATUS_INFO,
@@ -96,24 +94,16 @@ export function usePaneStatusFooter({
   enabled = true,
 }: PaneStatusInfoOptions & {
   registrationId: string;
-  /** The original failure for reports when the footer draws a translated message. */
-  reportError?: string | null;
-  /** An upstream failure whose text is already final. */
-  literalError?: boolean;
   emptyResult?: boolean;
   hints?: PaneHint[];
   enabled?: boolean;
 }) {
   const language = useAppLanguage();
   const statusInfo = useMemo(
-    () => {
-      const segments = buildPaneStatusInfo({ loading, error: literalError ? null : error, stale, info });
-      if (literalError && error) segments.push({ id: "error", parts: [{ text: error, tone: "warning", literal: true }] });
-      return segments;
-    },
-    [error, info, language, literalError, loading, stale],
+    () => buildPaneStatusInfo({ loading, error, stale, info }),
+    [error, info, language, loading, stale],
   );
-  usePaneLoadErrorNode(loading, reportError, enabled);
+  usePaneLoadErrorNode(loading, error, enabled);
   useRemoteUiNode(enabled && emptyResult && !loading && !error ? {
     role: "pane-empty-result",
     label: "No results",

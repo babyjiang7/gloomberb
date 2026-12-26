@@ -14,9 +14,8 @@ import { SignInWall } from "../../../cloud-ui";
 import { isCloudSessionRequired, useResearchCloudSession } from "../../shared/research-cloud-session";
 import { newestFirst, quoteKey, quoteSpread, stickyTapePriceDigits, tapeClockNewYork, tapeConditionWords, tapePrice, tapeQuantity, tapeStampNewYork, tapeStatistics, tapeTicks, tapeAfterMoment, tapeMoment, tapeTimeOrder, tapeVenue, tradeKey, type TapeDigits } from "./model";
 import { usePinnedList } from "../../../../components/use-pinned-moment";
-import { t } from "../../../../i18n";
 import { useAppLanguage } from "../../../../i18n/react";
-import { displayCell } from "../../../../i18n/scoped-display";
+import { displayCell, scopedHint } from "../../../../i18n/scoped-display";
 import { useReaderClockZone } from "../../../../components/use-reader-clock-zone";
 import { shownTapeConditions, tapeColumns, tapeLots, tapeRange, tapeRank, tapeTemplate, tapeText } from "./display";
 import { useTape } from "./use-tape";
@@ -49,7 +48,6 @@ const QUOTES: DataTableColumn[] = [
 const QUOTE_DROP_ORDER = [["bidExchange", "askExchange"], ["bidSize", "askSize"]];
 type TapeRow = { id: string; trade?: TapeTrade; quote?: TapeQuote };
 const tapeRowId = (row: TapeRow) => row.id;
-const literalNotice = (notice: string) => notice;
 const rowTime = (row: TapeRow) => (row.trade ?? row.quote)!.timestamp;
 const tapeRowMoment = (row: TapeRow) => tapeMoment(rowTime(row));
 const tapeRowAfter = (row: TapeRow, at: number) => tapeAfterMoment(rowTime(row), at);
@@ -67,7 +65,7 @@ function TimeSalesView({ width, height, focused, symbol, exchange }: PaneProps &
   const colors = useThemeColors();
   const language = useAppLanguage();
   const tabs = useMemo(() => language === "zh-CN"
-    ? TABS.map((tab) => ({ ...tab, label: tapeText(tab.label, language), remoteLabel: t(tab.label) }))
+    ? TABS.map((tab) => ({ ...tab, label: tapeText(tab.label, language) }))
     : TABS, [language]);
   const session = useResearchCloudSession();
   const [refresh, setRefresh] = useState(0);
@@ -130,19 +128,12 @@ function TimeSalesView({ width, height, focused, symbol, exchange }: PaneProps &
     if (event.name === "r") { event.preventDefault(); reload(); }
   });
   const action = frozen ? "resume" : "pause";
-  usePaneFooter("time-sales:actions", () => ({ hints: [{
-    id: "pause", key: "space", displayKey: language === "zh-CN" ? tapeText("space") : undefined,
-    label: tapeText(action, language), remoteLabel: action, onPress: freeze,
-  }] }), [frozen, resource.data, resource.epoch, language]);
-  usePaneNoticeFooter({ registrationId: "time-sales:notices", focused,
-    displayNotice: language === "zh-CN" ? literalNotice : undefined,
-    notices: [...(data?.gaps ?? []), ...(resource.transport ? [resource.transport] : []),
+  usePaneFooter("time-sales:actions", () => ({ hints: [{ id: "pause", key: "space", label: scopedHint("tape:", action, action, language), onPress: freeze }] }), [frozen, resource.data, resource.epoch, language]);
+  usePaneNoticeFooter({ registrationId: "time-sales:notices", focused, notices: [...(data?.gaps ?? []), ...(resource.transport ? [resource.transport] : []),
     ...(pinnedBeforeTape ? [`The pinned moment is before this tape's first ${tab === "quotes" ? "quote" : "print"}, ${tapeStampNewYork(rowTime(rows.at(-1)!))}.`] : [])] });
-  const literalError = language === "zh-CN" && !!resource.error && !resource.localError;
-  const error = resource.localError && resource.error ? tapeText(resource.error) : resource.error;
   const day = data && lastSessionDay(data);
   const stamp = data && resource.savedAt != null ? tapeStampNewYork(data.asOf, language === "zh-CN" ? language : "en") : null;
-  usePaneStatusFooter({ registrationId: "time-sales:status", loading: resource.loading, error, literalError: literalError || undefined, reportError: resource.error,
+  usePaneStatusFooter({ registrationId: "time-sales:status", loading: resource.loading, error: resource.error,
     // The delay clock for a delayed tape and the session a tape from before today is of; the rows time today's prints.
     info: data ? [
       ...stamp != null ? [{ id: "feed", quoteStatus: true, asOf: true, parts: [{ text: tapeTemplate("as of {stamp}", { stamp }), tone: "muted" as const }] }]
@@ -180,7 +171,7 @@ function TimeSalesView({ width, height, focused, symbol, exchange }: PaneProps &
   if (!data && isCloudSessionRequired(resource.error)) return <SignInWall placement="time-sales-signin" action="view time and sales" needsVerification={session.needsVerification} />;
   return <Box width={width} height={height} flexDirection="column">
     {tabStrip}
-    <PaneStatusBody literalError={literalError} loading={resource.loading && !data} error={!data ? error : null} empty={!!data && !rows.length} emptyTitle="No observations in this window." subject={tab === "quotes" ? "NBBO observations" : "trade observations"}>
+    <PaneStatusBody loading={resource.loading && !data} error={!data ? resource.error : null} empty={!!data && !rows.length} emptyTitle="No observations in this window." subject={tab === "quotes" ? "NBBO observations" : "trade observations"}>
       {data && stats ? <DataTableStackView<TapeRow> columns={columns} items={rows}
         focused={focused} rootWidth={width} rootHeight={Math.max(3, height - tabRows)}
         selection={{ kind: "id", selectedId: selected, getId: (row) => row.id, onChange: setSelected }}

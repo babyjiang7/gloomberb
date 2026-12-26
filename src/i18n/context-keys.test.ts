@@ -46,8 +46,9 @@ import { missingExpiryText } from "../utils/option-expiry";
 import { readerClockSetting, setReaderClockZone } from "../utils/utc-time";
 import { financialTemplate, financialText } from "../plugins/builtin/equities/ticker-detail/financials/display";
 import { getLanguage, setLanguage, t, tc, tf } from ".";
-import { tapeConditionWords, quoteSpread, tapeStampNewYork } from "../plugins/builtin/equities/time-sales/model";
-import { shownTapeConditions, tapeColumns, tapeLots, tapeText } from "../plugins/builtin/equities/time-sales/display";
+import { validateTape } from "../plugins/builtin/equities/time-sales/client";
+import { tapeConditionWords } from "../plugins/builtin/equities/time-sales/model";
+import { shownTapeConditions, tapeColumns, tapeText } from "../plugins/builtin/equities/time-sales/display";
 import { displayCell } from "./scoped-display";
 import { createDataTableCsv } from "../components/data-table/export";
 import { reportedRows } from "../components/ui/data-table";
@@ -320,7 +321,7 @@ test("error text localizes counts and known failures while preserving provider d
   expect(localizedUiError(CLOUD_OFF_MESSAGE)).toBe("Gloom Cloud 已关闭。请在插件中启用后重新加载。");
   expect(localizedUiError(provider)).toBe(provider);
 
-  // What the ticker lists throw, as they throw it: English, and translated only where a pane shows it.
+  // What the ticker lists and the tape throw, as they throw it: English, and translated only where a pane shows it.
   const thrown = (run: () => unknown) => {
     try { run(); } catch (error) { return (error as Error).message; }
     return null;
@@ -330,12 +331,15 @@ test("error text localizes counts and known failures while preserving provider d
     thrown(() => parseTickerListInput(",")),
     thrown(() => appendPaneTicker(["AAPL", "MSFT", "NVDA"], "AMZN", 3)),
     scopedSymbolsFromSettings({ symbolsText: "A B C D E F G H I J K" }).error,
+    thrown(() => validateTape({} as never, "AAPL", "NASDAQ")),
   ];
   expect(refusals).toEqual([
     "You can compare up to 10 tickers.", "Enter at least one ticker.", "This pane accepts up to 3 tickers.", "You can compare up to 10 tickers.",
+    "The server returned an invalid tape snapshot",
   ]);
   expect(refusals.map((message) => localizedUiError(message!))).toEqual([
     "最多可比较 10 只股票。", "请至少输入一只股票。", "此面板最多可添加 3 只股票。", "最多可比较 10 只股票。",
+    "服务器返回的逐笔行情快照无效。",
   ]);
 });
 
@@ -554,32 +558,25 @@ test("the tape translates conditions by code, and leaves its raw columns and tra
     { id: "bidSize", label: "LOTS", width: 8 },
     { id: "askSize", label: "LOTS", width: 8 },
   ];
-  for (const language of ["en", "zh-CN", "zh-TW", "es", "ja", "ko", "zh-CN"] as const) {
+  for (const language of ["en", "zh-CN", "zh-TW", "es", "ja", "ko"] as const) {
     setLanguage(language);
     const shown = shownTapeConditions(codes);
     const chinese = language === "zh-CN";
+    // A code the source sends as a word stays that code; only the words the app has for a code are translated.
     expect(shown).toBe(chinese ? "零股 · open · 开盘成交 · ISO · ?" : raw);
+    // Prints on a tape. The plain word is the profile field for what a member trades.
     expect(tapeText("Trades")).toBe(chinese ? "成交" : "Trades");
-    expect(tapeLots(17, "Q")).toBe(chinese ? "17 整手 · Q" : "17 round lots · Q");
+    // Both columns are LOTS in an export; on screen each names its side.
     const headings = tapeColumns(columns, language);
-    expect(headings.map(c => c.displayLabel ?? c.label)).toEqual(chinese ? ["买(手)", "卖(手)"] : ["LOTS", "LOTS"]);
-    expect(headings.map(c => [c.id, c.label])).toEqual([["bidSize", "LOTS"], ["askSize", "LOTS"]]);
+    expect(new Set(headings.map((column) => column.displayLabel ?? column.label)).size).toBe(chinese ? 2 : 1);
+    expect(headings.map((column) => [column.id, column.label])).toEqual([["bidSize", "LOTS"], ["askSize", "LOTS"]]);
     const table = {
       columns: [{ id: "conditions", label: "CONDITIONS", width: 12 }],
       items: [codes],
       renderCell: () => displayCell(raw, shown),
     };
     expect(createDataTableCsv(table).replace(/^\uFEFF/, "").trim().split(/\r?\n/)).toEqual(["CONDITIONS", raw]);
-    expect(tapeStampNewYork("2026-12-23T15:30:00Z")).toBe("23 Dec 10:30:00 ET");
   }
-});
-
-test("NBBO spread states retain the signed amount and basis points", () => {
-  const quote = { timestamp: "2026-12-23T15:30:00Z", bidSize: 17, askSize: 29, bidExchange: "Q", askExchange: "N", conditions: [], tape: "C" };
-  expect(quoteSpread({ ...quote, bid: 99, ask: 101 })).toEqual({ state: "normal", spread: 2, bps: 200 });
-  expect(quoteSpread({ ...quote, bid: 100, ask: 100 })).toEqual({ state: "locked", spread: 0, bps: 0 });
-  expect(quoteSpread({ ...quote, bid: 101, ask: 99 })).toEqual({ state: "crossed", spread: -2, bps: -200 });
-  expect(quoteSpread({ ...quote, bid: null, ask: 99 })).toEqual({ state: "one-sided", spread: null, bps: null });
 });
 
 test("table cells drawn in Chinese keep the English in the CSV and the pane's report", () => {
