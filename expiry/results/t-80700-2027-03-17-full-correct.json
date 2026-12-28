@@ -1,0 +1,32 @@
+{
+  "symbol": "80700:HKEX",
+  "input": "CNY",
+  "time": "2027-03-17T03:00:00.000Z",
+  "text": "> \nSearch or run a command · Ask Gloom\n  ⌘K\nHelp\n?\nSSE open\n · 4h left\nCSI 300 \n—\n80700:HKEX\nOverview\nChart\nFinancials\nAnalysts\nEvents\nFilings\nOwnership\nPeople\nBuzz\nNotes\nTencent Holdings\nHKEX\nAbout\n✓ Watching\nLast\n+CN¥0.10 +0.03%\nCN¥305.00\nPrice breakdown\nStock Connect · Southbound\nEligibility\nUnverified\n¥320\n¥290\nCN¥305.00\n17 Jan 2027\n25\n1 Feb\n8\n15\n22\n1 Mar\n8\n17 Mar 2027\n1M\n0.00%\nChart\nWhat changed on Tencent Holdings’s last earnings call?\nMore\nPositions\nAccount\nQty\nAvg\nMark\nCost\nValue\nP&L\nRet\nMain Portfolio\n37 sh\nCN¥1.00\nCN¥305.00\nCN¥37.00\nCN¥11,285.00\n+CN¥11,248.00\n+30400.00%\n$\nGet live news\n←→\ntabs\n+\nLog in\n15m\ndelayed\nFeedback",
+  "rows": {
+    "80700:HKEX": {
+      "ticker": "80700:HKEX",
+      "exchange": "HKEX",
+      "name": "Tencent Holdings",
+      "assetCategory": "EQUITY",
+      "currency": "CNY",
+      "portfolios": [
+        "main"
+      ],
+      "watchlists": [
+        "watchlist"
+      ],
+      "custom": {},
+      "tags": [],
+      "positions": [
+        {
+          "portfolio": "main",
+          "broker": "manual",
+          "shares": 37,
+          "avgCost": 1,
+          "currency": "CNY"
+        }
+      ]
+    }
+  }
+}

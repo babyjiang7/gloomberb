@@ -1,0 +1,32 @@
+{
+  "symbol": "0700:HKEX",
+  "input": "HKD",
+  "time": "2027-03-16T03:00:00.000Z",
+  "text": "> \nSearch or run a command · Ask Gloom\n  ⌘K\nHelp\n?\nSSE open\n · 4h left\nCSI 300 \n—\nPortfolio\nMain Portfolio\nWatchlist\nVal\nHK$13,283\n(latest print)\nDay\n+HK$3.70\n(+0.03%)\nvs Mon 15 Mar close\nP&L\n+HK$13,246\n(+35800.00%)\nTICKER\nLAST\nCHG%\nAS OF SHANGHAI\n1M\nSHARES\nAVG COST\nCOST (HKD)\nMKT VAL (HKD)\nDAY (HKD)\nP&L (HKD)\nP&L%\n● 0700:HKEX\n359.00\n+0.03%\nTue 11:00\n37\n1.00\n37\n13.3k\n+3.70\n+13.2k\n+35800.00%\n \nd\ndelete\ns\ngrid\na\nadd\n+\nLog in\n15m\ndelayed\nFeedback",
+  "rows": {
+    "0700:HKEX": {
+      "ticker": "0700:HKEX",
+      "exchange": "HKEX",
+      "name": "Tencent Holdings",
+      "assetCategory": "EQUITY",
+      "currency": "",
+      "portfolios": [
+        "main"
+      ],
+      "watchlists": [
+        "watchlist"
+      ],
+      "custom": {},
+      "tags": [],
+      "positions": [
+        {
+          "portfolio": "main",
+          "broker": "manual",
+          "shares": 37,
+          "avgCost": 1,
+          "currency": "HKD"
+        }
+      ]
+    }
+  }
+}

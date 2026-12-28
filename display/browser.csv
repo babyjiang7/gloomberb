@@ -1,0 +1,17 @@
+pane,symbol,date_hkt,metadata_currency,input,quote_currency,last,watch_ccy,position_mark,position_value,position_pnl
+book,0700:HKEX,2026-12-28,absent,correct,HKD,,,,"HK$13,283","+HK$13,246"
+book,0700:HKEX,2026-12-28,absent,swapped,CNY,,,,—,—
+book,80700:HKEX,2026-12-28,absent,correct,CNY,,,,"CN¥11,285","+CN¥11,248"
+book,80700:HKEX,2026-12-28,absent,swapped,HKD,,,,—,—
+qq,0700:HKEX,2026-12-28,absent,correct,HKD,HK$359.00,,,,
+qq,0700:HKEX,2026-12-28,absent,swapped,CNY,CN¥777.77,,,,
+qq,80700:HKEX,2026-12-28,absent,correct,CNY,CN¥305.00,,,,
+qq,80700:HKEX,2026-12-28,absent,swapped,HKD,HK$777.77,,,,
+t,0700:HKEX,2026-12-28,absent,correct,HKD,HK$359.00,,HK$359.00,"HK$13,283.00","+HK$13,246.00"
+t,0700:HKEX,2026-12-28,absent,swapped,CNY,CN¥777.77,,—,—,—
+t,80700:HKEX,2026-12-28,absent,correct,CNY,CN¥305.00,,CN¥305.00,"CN¥11,285.00","+CN¥11,248.00"
+t,80700:HKEX,2026-12-28,absent,swapped,HKD,HK$777.77,,—,—,—
+watch,0700:HKEX,2026-12-28,absent,correct,HKD,359.00,HKD,,,
+watch,0700:HKEX,2026-12-28,absent,swapped,CNY,777.77,HKD,,,
+watch,80700:HKEX,2026-12-28,absent,correct,CNY,305.00,CNY,,,
+watch,80700:HKEX,2026-12-28,absent,swapped,HKD,777.77,CNY,,,

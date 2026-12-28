@@ -1,0 +1,32 @@
+{
+  "symbol": "80700:HKEX",
+  "input": "CNY",
+  "time": "2027-03-16T03:00:00.000Z",
+  "text": "> \nSearch or run a command · Ask Gloom\n  ⌘K\nHelp\n?\nSSE open\n · 4h left\nCSI 300 \n—\nPortfolio\nMain Portfolio\nWatchlist\nVal\nCN¥11,285\n(latest print)\nDay\n+CN¥3.70\n(+0.03%)\nvs Mon 15 Mar close\nP&L\n+CN¥11,248\n(+30400.00%)\nTICKER\nLAST\nCHG%\nAS OF SHANGHAI\n1M\nSHARES\nAVG COST\nCOST (CNY)\nMKT VAL (CNY)\nDAY (CNY)\nP&L (CNY)\nP&L%\n● 80700:HKEX\n305.00\n+0.03%\nTue 11:00\n37\n1.00\n37\n11.3k\n+3.70\n+11.2k\n+30400.00%\n \nd\ndelete\ns\ngrid\na\nadd\n+\nLog in\n15m\ndelayed\nFeedback",
+  "rows": {
+    "80700:HKEX": {
+      "ticker": "80700:HKEX",
+      "exchange": "HKEX",
+      "name": "Tencent Holdings",
+      "assetCategory": "EQUITY",
+      "currency": "",
+      "portfolios": [
+        "main"
+      ],
+      "watchlists": [
+        "watchlist"
+      ],
+      "custom": {},
+      "tags": [],
+      "positions": [
+        {
+          "portfolio": "main",
+          "broker": "manual",
+          "shares": 37,
+          "avgCost": 1,
+          "currency": "CNY"
+        }
+      ]
+    }
+  }
+}

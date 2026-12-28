@@ -1,0 +1,1 @@
+HKEX dual-counter holdings can use a conflicting quote after the bundled counter directory expires

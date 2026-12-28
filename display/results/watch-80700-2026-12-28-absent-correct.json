@@ -1,0 +1,31 @@
+{
+  "symbol": "80700:HKEX",
+  "input": "CNY",
+  "time": "2026-12-28T03:00:00.000Z",
+  "text": "> \nSearch or run a command · Ask Gloom\n  ⌘K\nHelp\n?\nSSE open\n · 4h left\nCSI 300 \n—\nPortfolio\nMain Portfolio\nWatchlist\nAvg Day\n+0.03%\nvs Thu 24 Dec close\nTICKER\nLAST\nCCY\nCHG%\nAS OF SHANGHAI\n1M\n● 80700:HKEX\n305.00\nCNY\n+0.03%\nMon 11:00\n \nFX 1 rate time unknown\nd\ndelete\na\nadd\n+\nLog in\n15m\ndelayed\nFeedback",
+  "rows": {
+    "80700:HKEX": {
+      "ticker": "80700:HKEX",
+      "exchange": "HKEX",
+      "name": "Tencent Holdings",
+      "assetCategory": "EQUITY",
+      "portfolios": [
+        "main"
+      ],
+      "watchlists": [
+        "watchlist"
+      ],
+      "custom": {},
+      "tags": [],
+      "positions": [
+        {
+          "portfolio": "main",
+          "broker": "manual",
+          "shares": 37,
+          "avgCost": 1,
+          "currency": "CNY"
+        }
+      ]
+    }
+  }
+}

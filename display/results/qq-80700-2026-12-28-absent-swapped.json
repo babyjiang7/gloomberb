@@ -1,0 +1,31 @@
+{
+  "symbol": "80700:HKEX",
+  "input": "HKD",
+  "time": "2026-12-28T03:00:00.000Z",
+  "text": "> \nSearch or run a command · Ask Gloom\n  ⌘K\nHelp\n?\nSSE open\n · 4h left\nCSI 300 \n—\n80700:HKEX\n80700:HKEX\nTencent Holdings\nHK$777.77\n+0.10\n+0.01%\nOPEN · 11:00 Shanghai\n1M HK$777.77 – HK$777.77\na\nadd\nt\ntickers\n+\nLog in\n15m\ndelayed\nFeedback",
+  "rows": {
+    "80700:HKEX": {
+      "ticker": "80700:HKEX",
+      "exchange": "HKEX",
+      "name": "Tencent Holdings",
+      "assetCategory": "EQUITY",
+      "portfolios": [
+        "main"
+      ],
+      "watchlists": [
+        "watchlist"
+      ],
+      "custom": {},
+      "tags": [],
+      "positions": [
+        {
+          "portfolio": "main",
+          "broker": "manual",
+          "shares": 37,
+          "avgCost": 1,
+          "currency": "CNY"
+        }
+      ]
+    }
+  }
+}
