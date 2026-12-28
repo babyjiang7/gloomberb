@@ -1,0 +1,57 @@
+{
+  "before": {
+    "600519:SSE": {
+      "currency": "CNY",
+      "exchange": "SSE",
+      "positions": 1,
+      "shares": 10,
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [
+        "main"
+      ]
+    }
+  },
+  "query": {
+    "600519:SSE": {
+      "currency": "CNY",
+      "exchange": "SSE",
+      "positions": 1,
+      "shares": 10,
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [
+        "main"
+      ]
+    }
+  },
+  "after": {
+    "600519:SSE": {
+      "currency": "CNY",
+      "exchange": "SSE",
+      "positions": 1,
+      "shares": 10,
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [
+        "main"
+      ]
+    },
+    "600519:XSHG": {
+      "currency": "CNY",
+      "exchange": "SSE",
+      "positions": 0,
+      "shares": 0,
+      "watchlists": [],
+      "portfolios": []
+    }
+  },
+  "binding": {
+    "kind": "fixed",
+    "symbol": "600519:XSHG",
+    "instrument": null
+  }
+}

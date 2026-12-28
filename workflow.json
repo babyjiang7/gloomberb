@@ -1,0 +1,254 @@
+[
+  {
+    "saved": "600519:SSE",
+    "query": "600519:SSE",
+    "runs": [
+      {
+        "target": "600519:XSHG",
+        "targetPositions": 0,
+        "keys": [
+          "600519:SSE",
+          "600519:XSHG"
+        ]
+      },
+      {
+        "target": "600519:XSHG",
+        "targetPositions": 0,
+        "keys": [
+          "600519:SSE",
+          "600519:XSHG"
+        ]
+      }
+    ]
+  },
+  {
+    "saved": "600519:XSHG",
+    "query": "600519:SSE",
+    "runs": [
+      {
+        "target": "600519:XSHG",
+        "targetPositions": 1,
+        "keys": [
+          "600519:XSHG"
+        ]
+      },
+      {
+        "target": "600519:XSHG",
+        "targetPositions": 1,
+        "keys": [
+          "600519:XSHG"
+        ]
+      }
+    ]
+  },
+  {
+    "saved": "002273:SZSE",
+    "query": "002273:SZSE",
+    "runs": [
+      {
+        "target": "002273:XSHE",
+        "targetPositions": 0,
+        "keys": [
+          "002273:SZSE",
+          "002273:XSHE"
+        ]
+      },
+      {
+        "target": "002273:XSHE",
+        "targetPositions": 0,
+        "keys": [
+          "002273:SZSE",
+          "002273:XSHE"
+        ]
+      }
+    ]
+  },
+  {
+    "saved": "002273:XSHE",
+    "query": "002273:SZSE",
+    "runs": [
+      {
+        "target": "002273:XSHE",
+        "targetPositions": 1,
+        "keys": [
+          "002273:XSHE"
+        ]
+      },
+      {
+        "target": "002273:XSHE",
+        "targetPositions": 1,
+        "keys": [
+          "002273:XSHE"
+        ]
+      }
+    ]
+  },
+  {
+    "saved": "510300:SSE",
+    "query": "510300:SSE",
+    "runs": [
+      {
+        "target": "510300:XSHG",
+        "targetPositions": 0,
+        "keys": [
+          "510300:SSE",
+          "510300:XSHG"
+        ]
+      },
+      {
+        "target": "510300:XSHG",
+        "targetPositions": 0,
+        "keys": [
+          "510300:SSE",
+          "510300:XSHG"
+        ]
+      }
+    ]
+  },
+  {
+    "saved": "510300:XSHG",
+    "query": "510300:SSE",
+    "runs": [
+      {
+        "target": "510300:XSHG",
+        "targetPositions": 1,
+        "keys": [
+          "510300:XSHG"
+        ]
+      },
+      {
+        "target": "510300:XSHG",
+        "targetPositions": 1,
+        "keys": [
+          "510300:XSHG"
+        ]
+      }
+    ]
+  },
+  {
+    "saved": "159919:SZSE",
+    "query": "159919:SZSE",
+    "runs": [
+      {
+        "target": "159919:XSHE",
+        "targetPositions": 0,
+        "keys": [
+          "159919:SZSE",
+          "159919:XSHE"
+        ]
+      },
+      {
+        "target": "159919:XSHE",
+        "targetPositions": 0,
+        "keys": [
+          "159919:SZSE",
+          "159919:XSHE"
+        ]
+      }
+    ]
+  },
+  {
+    "saved": "159919:XSHE",
+    "query": "159919:SZSE",
+    "runs": [
+      {
+        "target": "159919:XSHE",
+        "targetPositions": 1,
+        "keys": [
+          "159919:XSHE"
+        ]
+      },
+      {
+        "target": "159919:XSHE",
+        "targetPositions": 1,
+        "keys": [
+          "159919:XSHE"
+        ]
+      }
+    ]
+  },
+  {
+    "saved": "0700:HKEX",
+    "query": "0700:HKEX",
+    "runs": [
+      {
+        "target": "0700:XHKG",
+        "targetPositions": 0,
+        "keys": [
+          "0700:HKEX",
+          "0700:XHKG"
+        ]
+      },
+      {
+        "target": "0700:XHKG",
+        "targetPositions": 0,
+        "keys": [
+          "0700:HKEX",
+          "0700:XHKG"
+        ]
+      }
+    ]
+  },
+  {
+    "saved": "0700:XHKG",
+    "query": "0700:HKEX",
+    "runs": [
+      {
+        "target": "0700:XHKG",
+        "targetPositions": 1,
+        "keys": [
+          "0700:XHKG"
+        ]
+      },
+      {
+        "target": "0700:XHKG",
+        "targetPositions": 1,
+        "keys": [
+          "0700:XHKG"
+        ]
+      }
+    ]
+  },
+  {
+    "saved": "80700:HKEX",
+    "query": "80700:HKEX",
+    "runs": [
+      {
+        "target": "80700:XHKG",
+        "targetPositions": 0,
+        "keys": [
+          "80700:HKEX",
+          "80700:XHKG"
+        ]
+      },
+      {
+        "target": "80700:XHKG",
+        "targetPositions": 0,
+        "keys": [
+          "80700:HKEX",
+          "80700:XHKG"
+        ]
+      }
+    ]
+  },
+  {
+    "saved": "80700:XHKG",
+    "query": "80700:HKEX",
+    "runs": [
+      {
+        "target": "80700:XHKG",
+        "targetPositions": 1,
+        "keys": [
+          "80700:XHKG"
+        ]
+      },
+      {
+        "target": "80700:XHKG",
+        "targetPositions": 1,
+        "keys": [
+          "80700:XHKG"
+        ]
+      }
+    ]
+  }
+]
