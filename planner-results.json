@@ -1,0 +1,62 @@
+[
+  {
+    "storage": "SQLite",
+    "keys": [
+      {
+        "stored": "600519:SSE",
+        "exported": "600519:SSE",
+        "shares": 37,
+        "watchlists": [
+          "watchlist"
+        ]
+      },
+      {
+        "stored": "600519:XSHG",
+        "exported": "600519:SSE",
+        "shares": 83,
+        "watchlists": []
+      }
+    ],
+    "plannedRows": 0,
+    "skipped": [
+      {
+        "setId": 2,
+        "line": 2,
+        "label": "600519",
+        "kind": "lookup",
+        "reason": "Multiple holdings match 600519 on SSE. Resolve the duplicate listings before importing.",
+        "symbol": "600519"
+      }
+    ]
+  },
+  {
+    "storage": "JSON",
+    "keys": [
+      {
+        "stored": "600519:SSE",
+        "exported": "600519:SSE",
+        "shares": 37,
+        "watchlists": [
+          "watchlist"
+        ]
+      },
+      {
+        "stored": "600519:XSHG",
+        "exported": "600519:SSE",
+        "shares": 83,
+        "watchlists": []
+      }
+    ],
+    "plannedRows": 0,
+    "skipped": [
+      {
+        "setId": 2,
+        "line": 2,
+        "label": "600519",
+        "kind": "lookup",
+        "reason": "Multiple holdings match 600519 on SSE. Resolve the duplicate listings before importing.",
+        "symbol": "600519"
+      }
+    ]
+  }
+]
