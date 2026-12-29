@@ -1,0 +1,294 @@
+{
+  "samples": [
+    {
+      "activeTickerSymbol": "600519:SSE",
+      "query": "我想添加自选",
+      "input": "AW",
+      "shown": false,
+      "calls": []
+    },
+    {
+      "activeTickerSymbol": "600519:SSE",
+      "query": "我想添加自选",
+      "input": "ＡＷ",
+      "shown": true,
+      "calls": [
+        {
+          "command": "add-watchlist",
+          "arg": null
+        }
+      ]
+    },
+    {
+      "activeTickerSymbol": "600519:SSE",
+      "query": "我想添加自选",
+      "input": "AW　80700:HKEX",
+      "shown": true,
+      "calls": [
+        {
+          "command": "add-watchlist",
+          "arg": null
+        }
+      ]
+    },
+    {
+      "activeTickerSymbol": "600519:SSE",
+      "query": "我想添加自选",
+      "input": "AW 80700:HKEX",
+      "shown": true,
+      "calls": [
+        {
+          "command": "add-watchlist",
+          "arg": "80700:HKEX"
+        }
+      ]
+    },
+    {
+      "activeTickerSymbol": "600519:SSE",
+      "query": "我想添加持仓",
+      "input": "AP",
+      "shown": false,
+      "calls": []
+    },
+    {
+      "activeTickerSymbol": "600519:SSE",
+      "query": "我想添加持仓",
+      "input": "ＡＰ",
+      "shown": true,
+      "calls": [
+        {
+          "command": "add-portfolio",
+          "arg": null
+        }
+      ]
+    },
+    {
+      "activeTickerSymbol": "600519:SSE",
+      "query": "我想添加持仓",
+      "input": "AP　80700:HKEX",
+      "shown": true,
+      "calls": [
+        {
+          "command": "add-portfolio",
+          "arg": null
+        }
+      ]
+    },
+    {
+      "activeTickerSymbol": "600519:SSE",
+      "query": "我想添加持仓",
+      "input": "AP 80700:HKEX",
+      "shown": true,
+      "calls": [
+        {
+          "command": "add-portfolio",
+          "arg": "80700:HKEX"
+        }
+      ]
+    },
+    {
+      "activeTickerSymbol": "600519:SSE",
+      "query": "怎么添加自选",
+      "input": "AW",
+      "shown": true,
+      "calls": [
+        {
+          "command": "add-watchlist",
+          "arg": null
+        }
+      ]
+    },
+    {
+      "activeTickerSymbol": "600519:SSE",
+      "query": "怎么添加自选",
+      "input": "ＡＷ",
+      "shown": true,
+      "calls": [
+        {
+          "command": "add-watchlist",
+          "arg": null
+        }
+      ]
+    },
+    {
+      "activeTickerSymbol": "600519:SSE",
+      "query": "怎么添加自选",
+      "input": "AW　80700:HKEX",
+      "shown": true,
+      "calls": [
+        {
+          "command": "add-watchlist",
+          "arg": null
+        }
+      ]
+    },
+    {
+      "activeTickerSymbol": "600519:SSE",
+      "query": "怎么添加自选",
+      "input": "AW 80700:HKEX",
+      "shown": true,
+      "calls": [
+        {
+          "command": "add-watchlist",
+          "arg": "80700:HKEX"
+        }
+      ]
+    },
+    {
+      "activeTickerSymbol": null,
+      "query": "我想添加自选",
+      "input": "AW",
+      "shown": false,
+      "calls": []
+    },
+    {
+      "activeTickerSymbol": null,
+      "query": "我想添加自选",
+      "input": "ＡＷ",
+      "shown": true,
+      "calls": [
+        {
+          "command": "add-watchlist",
+          "arg": null
+        }
+      ]
+    },
+    {
+      "activeTickerSymbol": null,
+      "query": "我想添加自选",
+      "input": "AW　80700:HKEX",
+      "shown": true,
+      "calls": [
+        {
+          "command": "add-watchlist",
+          "arg": null
+        }
+      ]
+    },
+    {
+      "activeTickerSymbol": null,
+      "query": "我想添加自选",
+      "input": "AW 80700:HKEX",
+      "shown": true,
+      "calls": [
+        {
+          "command": "add-watchlist",
+          "arg": "80700:HKEX"
+        }
+      ]
+    },
+    {
+      "activeTickerSymbol": null,
+      "query": "我想添加持仓",
+      "input": "AP",
+      "shown": false,
+      "calls": []
+    },
+    {
+      "activeTickerSymbol": null,
+      "query": "我想添加持仓",
+      "input": "ＡＰ",
+      "shown": true,
+      "calls": [
+        {
+          "command": "add-portfolio",
+          "arg": null
+        }
+      ]
+    },
+    {
+      "activeTickerSymbol": null,
+      "query": "我想添加持仓",
+      "input": "AP　80700:HKEX",
+      "shown": true,
+      "calls": [
+        {
+          "command": "add-portfolio",
+          "arg": null
+        }
+      ]
+    },
+    {
+      "activeTickerSymbol": null,
+      "query": "我想添加持仓",
+      "input": "AP 80700:HKEX",
+      "shown": true,
+      "calls": [
+        {
+          "command": "add-portfolio",
+          "arg": "80700:HKEX"
+        }
+      ]
+    },
+    {
+      "activeTickerSymbol": null,
+      "query": "怎么添加自选",
+      "input": "AW",
+      "shown": true,
+      "calls": [
+        {
+          "command": "add-watchlist",
+          "arg": null
+        }
+      ]
+    },
+    {
+      "activeTickerSymbol": null,
+      "query": "怎么添加自选",
+      "input": "ＡＷ",
+      "shown": true,
+      "calls": [
+        {
+          "command": "add-watchlist",
+          "arg": null
+        }
+      ]
+    },
+    {
+      "activeTickerSymbol": null,
+      "query": "怎么添加自选",
+      "input": "AW　80700:HKEX",
+      "shown": true,
+      "calls": [
+        {
+          "command": "add-watchlist",
+          "arg": null
+        }
+      ]
+    },
+    {
+      "activeTickerSymbol": null,
+      "query": "怎么添加自选",
+      "input": "AW 80700:HKEX",
+      "shown": true,
+      "calls": [
+        {
+          "command": "add-watchlist",
+          "arg": "80700:HKEX"
+        }
+      ]
+    }
+  ],
+  "controls": [
+    {
+      "active": "600519:SSE",
+      "raw": null,
+      "symbol": "600519:SSE"
+    },
+    {
+      "active": "600519:SSE",
+      "raw": "80700:HKEX",
+      "symbol": "80700:HKEX"
+    },
+    {
+      "active": null,
+      "raw": null,
+      "symbol": null
+    },
+    {
+      "active": null,
+      "raw": "80700:HKEX",
+      "symbol": "80700:HKEX"
+    }
+  ]
+}

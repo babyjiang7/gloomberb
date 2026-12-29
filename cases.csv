@@ -1,0 +1,49 @@
+tree,focus,query,input,separator,dispatch,argument
+main,600519:SSE,我想添加自选,AW,,filtered,
+main,600519:SSE,我想添加自选,ＡＷ,,add-watchlist,
+main,600519:SSE,我想添加自选,AW　80700:HKEX,U+3000,add-watchlist,
+main,600519:SSE,我想添加自选,AW 80700:HKEX,U+0020,add-watchlist,80700:HKEX
+main,600519:SSE,我想添加持仓,AP,,filtered,
+main,600519:SSE,我想添加持仓,ＡＰ,,add-portfolio,
+main,600519:SSE,我想添加持仓,AP　80700:HKEX,U+3000,add-portfolio,
+main,600519:SSE,我想添加持仓,AP 80700:HKEX,U+0020,add-portfolio,80700:HKEX
+main,600519:SSE,怎么添加自选,AW,,add-watchlist,
+main,600519:SSE,怎么添加自选,ＡＷ,,add-watchlist,
+main,600519:SSE,怎么添加自选,AW　80700:HKEX,U+3000,add-watchlist,
+main,600519:SSE,怎么添加自选,AW 80700:HKEX,U+0020,add-watchlist,80700:HKEX
+main,,我想添加自选,AW,,filtered,
+main,,我想添加自选,ＡＷ,,add-watchlist,
+main,,我想添加自选,AW　80700:HKEX,U+3000,add-watchlist,
+main,,我想添加自选,AW 80700:HKEX,U+0020,add-watchlist,80700:HKEX
+main,,我想添加持仓,AP,,filtered,
+main,,我想添加持仓,ＡＰ,,add-portfolio,
+main,,我想添加持仓,AP　80700:HKEX,U+3000,add-portfolio,
+main,,我想添加持仓,AP 80700:HKEX,U+0020,add-portfolio,80700:HKEX
+main,,怎么添加自选,AW,,add-watchlist,
+main,,怎么添加自选,ＡＷ,,add-watchlist,
+main,,怎么添加自选,AW　80700:HKEX,U+3000,add-watchlist,
+main,,怎么添加自选,AW 80700:HKEX,U+0020,add-watchlist,80700:HKEX
+with-3671,600519:SSE,我想添加自选,AW,,filtered,
+with-3671,600519:SSE,我想添加自选,ＡＷ,,add-watchlist,
+with-3671,600519:SSE,我想添加自选,AW　80700:HKEX,U+3000,add-watchlist,80700:HKEX
+with-3671,600519:SSE,我想添加自选,AW 80700:HKEX,U+0020,add-watchlist,80700:HKEX
+with-3671,600519:SSE,我想添加持仓,AP,,filtered,
+with-3671,600519:SSE,我想添加持仓,ＡＰ,,add-portfolio,
+with-3671,600519:SSE,我想添加持仓,AP　80700:HKEX,U+3000,add-portfolio,80700:HKEX
+with-3671,600519:SSE,我想添加持仓,AP 80700:HKEX,U+0020,add-portfolio,80700:HKEX
+with-3671,600519:SSE,怎么添加自选,AW,,add-watchlist,
+with-3671,600519:SSE,怎么添加自选,ＡＷ,,add-watchlist,
+with-3671,600519:SSE,怎么添加自选,AW　80700:HKEX,U+3000,add-watchlist,80700:HKEX
+with-3671,600519:SSE,怎么添加自选,AW 80700:HKEX,U+0020,add-watchlist,80700:HKEX
+with-3671,,我想添加自选,AW,,filtered,
+with-3671,,我想添加自选,ＡＷ,,add-watchlist,
+with-3671,,我想添加自选,AW　80700:HKEX,U+3000,add-watchlist,80700:HKEX
+with-3671,,我想添加自选,AW 80700:HKEX,U+0020,add-watchlist,80700:HKEX
+with-3671,,我想添加持仓,AP,,filtered,
+with-3671,,我想添加持仓,ＡＰ,,add-portfolio,
+with-3671,,我想添加持仓,AP　80700:HKEX,U+3000,add-portfolio,80700:HKEX
+with-3671,,我想添加持仓,AP 80700:HKEX,U+0020,add-portfolio,80700:HKEX
+with-3671,,怎么添加自选,AW,,add-watchlist,
+with-3671,,怎么添加自选,ＡＷ,,add-watchlist,
+with-3671,,怎么添加自选,AW　80700:HKEX,U+3000,add-watchlist,80700:HKEX
+with-3671,,怎么添加自选,AW 80700:HKEX,U+0020,add-watchlist,80700:HKEX
