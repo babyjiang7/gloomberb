@@ -1,0 +1,108 @@
+[
+  {
+    "code": "HP",
+    "actions": [
+      {
+        "paneId": "historical-prices",
+        "instanceId": "historical-prices:600519~3ASSE",
+        "title": "HP 600519:SSE",
+        "binding": {
+          "kind": "fixed",
+          "symbol": "600519:SSE",
+          "instrument": null
+        }
+      }
+    ],
+    "rows": [
+      {
+        "key": "600519:SSE",
+        "shares": [
+          10
+        ]
+      }
+    ]
+  },
+  {
+    "code": "FA",
+    "actions": [
+      {
+        "paneId": "financial-analysis",
+        "instanceId": "financial-analysis:600519~3ASSE",
+        "title": "FA 600519:SSE",
+        "binding": {
+          "kind": "fixed",
+          "symbol": "600519:SSE",
+          "instrument": null
+        }
+      }
+    ],
+    "rows": [
+      {
+        "key": "600519:SSE",
+        "shares": [
+          10
+        ]
+      }
+    ]
+  },
+  {
+    "code": "QQ",
+    "actions": [
+      {
+        "event": "ticker:added",
+        "symbol": "600519:XSHG"
+      },
+      {
+        "paneId": "quote-monitor",
+        "title": "600519:SSE",
+        "binding": {
+          "kind": "fixed",
+          "symbol": "600519:XSHG"
+        },
+        "settings": {
+          "symbol": "600519:XSHG",
+          "symbols": [
+            "600519:XSHG"
+          ],
+          "symbolsText": "600519:XSHG"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "key": "600519:SSE",
+        "shares": [
+          10
+        ]
+      },
+      {
+        "key": "600519:XSHG",
+        "shares": []
+      }
+    ]
+  },
+  {
+    "code": "invalid-list",
+    "actions": [
+      {
+        "event": "ticker:added",
+        "symbol": "600519:XSHG"
+      },
+      {
+        "error": "Error: No ticker match found for \"ZZZXQ999999\"."
+      }
+    ],
+    "rows": [
+      {
+        "key": "600519:SSE",
+        "shares": [
+          10
+        ]
+      },
+      {
+        "key": "600519:XSHG",
+        "shares": []
+      }
+    ]
+  }
+]

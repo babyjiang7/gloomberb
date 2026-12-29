@@ -1,0 +1,19 @@
+revision,surface,command,phase,ticker_rows,empty_alias_present
+c2a6bf590,Web 1280,CMP,before,2,False
+c2a6bf590,Web 1280,CMP,query,2,False
+c2a6bf590,Web 1280,CMP,open,3,True
+c2a6bf590,Web 1280,CMP,end,3,True
+c2a6bf590,Web 1280,SA,before,2,False
+c2a6bf590,Web 1280,SA,query,2,False
+c2a6bf590,Web 1280,SA,open,2,False
+c2a6bf590,Web 1280,SA,end,2,False
+cc76ced88,TUI 80,CMP,before,9,False
+cc76ced88,TUI 80,CMP,query,9,False
+cc76ced88,TUI 80,CMP,form,10,True
+cc76ced88,TUI 80,CMP,cancel,10,True
+cc76ced88,TUI 80,CMP,restart,10,True
+cc76ced88,TUI 120,CMP,before,9,False
+cc76ced88,TUI 120,CMP,query,9,False
+cc76ced88,TUI 120,CMP,form,10,True
+cc76ced88,TUI 120,CMP,cancel,10,True
+cc76ced88,TUI 120,CMP,restart,10,True
