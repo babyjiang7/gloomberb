@@ -1,0 +1,60 @@
+[
+  {
+    "kind": "watchlist",
+    "overlap": false,
+    "preview": 111,
+    "ambient": 123,
+    "confirmation": "failed",
+    "calls": [
+      "preview",
+      "ambient",
+      "confirm",
+      "confirm"
+    ],
+    "saved": []
+  },
+  {
+    "kind": "watchlist",
+    "overlap": true,
+    "preview": 111,
+    "ambient": 123,
+    "confirmation": "failed",
+    "calls": [
+      "preview",
+      "ambient",
+      "confirm",
+      "confirm"
+    ],
+    "saved": []
+  },
+  {
+    "kind": "counter",
+    "overlap": false,
+    "preview": true,
+    "ambient": 123,
+    "confirmation": "failed",
+    "calls": [
+      "preview",
+      "preview",
+      "ambient",
+      "confirm",
+      "confirm"
+    ],
+    "saved": []
+  },
+  {
+    "kind": "counter",
+    "overlap": true,
+    "preview": true,
+    "ambient": 123,
+    "confirmation": "failed",
+    "calls": [
+      "preview",
+      "preview",
+      "ambient",
+      "confirm",
+      "confirm"
+    ],
+    "saved": []
+  }
+]

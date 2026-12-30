@@ -1,0 +1,88 @@
+[
+  {
+    "kind": "watchlist",
+    "overlap": false,
+    "preview": 111,
+    "ambient": 123,
+    "confirmation": null,
+    "retry": 222,
+    "calls": [
+      "preview",
+      "ambient",
+      "confirm",
+      "confirm",
+      "retry"
+    ]
+  },
+  {
+    "kind": "watchlist",
+    "overlap": true,
+    "preview": 111,
+    "ambient": 123,
+    "confirmation": 123,
+    "retry": 222,
+    "calls": [
+      "preview",
+      "ambient",
+      "retry"
+    ]
+  },
+  {
+    "kind": "portfolio",
+    "overlap": false,
+    "preview": 111,
+    "ambient": 123,
+    "confirmation": null,
+    "retry": 222,
+    "calls": [
+      "preview",
+      "ambient",
+      "confirm",
+      "confirm",
+      "retry"
+    ]
+  },
+  {
+    "kind": "portfolio",
+    "overlap": true,
+    "preview": 111,
+    "ambient": 123,
+    "confirmation": 123,
+    "retry": 222,
+    "calls": [
+      "preview",
+      "ambient",
+      "retry"
+    ]
+  },
+  {
+    "kind": "counter",
+    "overlap": false,
+    "preview": true,
+    "ambient": 123,
+    "confirmation": null,
+    "retry": true,
+    "calls": [
+      "preview",
+      "preview",
+      "ambient",
+      "confirm",
+      "confirm",
+      "retry"
+    ]
+  },
+  {
+    "kind": "counter",
+    "overlap": true,
+    "preview": true,
+    "ambient": 123,
+    "confirmation": true,
+    "retry": true,
+    "calls": [
+      "preview",
+      "preview",
+      "ambient",
+      "retry"
+    ]
+  }
+]

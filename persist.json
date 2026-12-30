@@ -1,0 +1,74 @@
+[
+  {
+    "kind": "watchlist",
+    "overlap": false,
+    "preview": 111,
+    "ambient": 123,
+    "confirmation": "failed",
+    "calls": [
+      "preview",
+      "ambient",
+      "confirm",
+      "confirm"
+    ],
+    "saved": []
+  },
+  {
+    "kind": "watchlist",
+    "overlap": true,
+    "preview": 111,
+    "ambient": 123,
+    "confirmation": "added",
+    "calls": [
+      "preview",
+      "ambient"
+    ],
+    "saved": [
+      [
+        "600519",
+        "SSE",
+        "CNY",
+        [
+          "mine"
+        ]
+      ]
+    ]
+  },
+  {
+    "kind": "counter",
+    "overlap": false,
+    "preview": true,
+    "ambient": 123,
+    "confirmation": "failed",
+    "calls": [
+      "preview",
+      "preview",
+      "ambient",
+      "confirm",
+      "confirm"
+    ],
+    "saved": []
+  },
+  {
+    "kind": "counter",
+    "overlap": true,
+    "preview": true,
+    "ambient": 123,
+    "confirmation": "added",
+    "calls": [
+      "preview",
+      "preview",
+      "ambient"
+    ],
+    "saved": [
+      [
+        "80700",
+        "HKEX",
+        "CNY",
+        [
+          "mine"
+        ]
+      ]
+    ]
+  }
+]
