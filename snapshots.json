@@ -1,0 +1,3926 @@
+[
+  {
+    "version": "new",
+    "mode": "RP",
+    "width": "1280",
+    "case": "Remove Capital-active",
+    "query": "Remove Capital",
+    "default": "AP",
+    "collections": [
+      {
+        "id": "main",
+        "name": "Remove Capital",
+        "currency": "CNY"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "reload": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    }
+  },
+  {
+    "version": "new",
+    "mode": "RP",
+    "width": "1280",
+    "case": "Remove Capital-inactive",
+    "query": "Remove Capital",
+    "default": "-",
+    "collections": [
+      {
+        "id": "main",
+        "name": "Main Portfolio",
+        "currency": "CNY"
+      },
+      {
+        "id": "other",
+        "name": "Remove Capital",
+        "currency": "CNY"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "reload": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    }
+  },
+  {
+    "version": "new",
+    "mode": "RP",
+    "width": "1280",
+    "case": "Remove Capital-security",
+    "query": "Remove Capital",
+    "default": "EQ",
+    "collections": [
+      {
+        "id": "main",
+        "name": "Main Portfolio",
+        "currency": "CNY"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "Remove Capital",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "ticker": "000001:SZSE",
+      "name": "Remove Capital",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "reload": {
+      "ticker": "000001:SZSE",
+      "name": "Remove Capital",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    }
+  },
+  {
+    "version": "new",
+    "mode": "RP",
+    "width": "1280",
+    "case": "自选移除-active",
+    "query": "自选移除",
+    "default": "AP",
+    "collections": [
+      {
+        "id": "main",
+        "name": "自选移除",
+        "currency": "CNY"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "reload": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    }
+  },
+  {
+    "version": "new",
+    "mode": "RP",
+    "width": "1280",
+    "case": "自选移除-inactive",
+    "query": "自选移除",
+    "default": "-",
+    "collections": [
+      {
+        "id": "main",
+        "name": "Main Portfolio",
+        "currency": "CNY"
+      },
+      {
+        "id": "other",
+        "name": "自选移除",
+        "currency": "CNY"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "reload": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    }
+  },
+  {
+    "version": "new",
+    "mode": "RP",
+    "width": "1280",
+    "case": "自选移除-security",
+    "query": "自选移除",
+    "default": "股票",
+    "collections": [
+      {
+        "id": "main",
+        "name": "Main Portfolio",
+        "currency": "CNY"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "自选移除",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "ticker": "000001:SZSE",
+      "name": "自选移除",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "reload": {
+      "ticker": "000001:SZSE",
+      "name": "自选移除",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    }
+  },
+  {
+    "version": "new",
+    "mode": "RP",
+    "width": "1280",
+    "case": "explicit",
+    "query": "remove from portfolio",
+    "default": "RP",
+    "collections": [
+      {
+        "id": "main",
+        "name": "Main Portfolio",
+        "currency": "CNY"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "portfolios": [],
+      "watchlists": [],
+      "positions": [],
+      "broker_contracts": [],
+      "custom": {},
+      "tags": [],
+      "ticker": "000001:SZSE",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "name": "平安银行",
+      "assetCategory": "EQUITY"
+    },
+    "reload": {
+      "portfolios": [],
+      "watchlists": [],
+      "positions": [],
+      "broker_contracts": [],
+      "custom": {},
+      "tags": [],
+      "ticker": "000001:SZSE",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "name": "平安银行",
+      "assetCategory": "EQUITY"
+    }
+  },
+  {
+    "version": "new",
+    "mode": "RP",
+    "width": "480",
+    "case": "Remove Capital-active",
+    "query": "Remove Capital",
+    "default": "AP",
+    "collections": [
+      {
+        "id": "main",
+        "name": "Remove Capital",
+        "currency": "CNY"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "reload": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    }
+  },
+  {
+    "version": "new",
+    "mode": "RP",
+    "width": "480",
+    "case": "Remove Capital-inactive",
+    "query": "Remove Capital",
+    "default": "-",
+    "collections": [
+      {
+        "id": "main",
+        "name": "Main Portfolio",
+        "currency": "CNY"
+      },
+      {
+        "id": "other",
+        "name": "Remove Capital",
+        "currency": "CNY"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "reload": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    }
+  },
+  {
+    "version": "new",
+    "mode": "RP",
+    "width": "480",
+    "case": "Remove Capital-security",
+    "query": "Remove Capital",
+    "default": "EQ",
+    "collections": [
+      {
+        "id": "main",
+        "name": "Main Portfolio",
+        "currency": "CNY"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "Remove Capital",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "ticker": "000001:SZSE",
+      "name": "Remove Capital",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "reload": {
+      "ticker": "000001:SZSE",
+      "name": "Remove Capital",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    }
+  },
+  {
+    "version": "new",
+    "mode": "RP",
+    "width": "480",
+    "case": "自选移除-active",
+    "query": "自选移除",
+    "default": "AP",
+    "collections": [
+      {
+        "id": "main",
+        "name": "自选移除",
+        "currency": "CNY"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "reload": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    }
+  },
+  {
+    "version": "new",
+    "mode": "RP",
+    "width": "480",
+    "case": "自选移除-inactive",
+    "query": "自选移除",
+    "default": "-",
+    "collections": [
+      {
+        "id": "main",
+        "name": "Main Portfolio",
+        "currency": "CNY"
+      },
+      {
+        "id": "other",
+        "name": "自选移除",
+        "currency": "CNY"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "reload": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    }
+  },
+  {
+    "version": "new",
+    "mode": "RP",
+    "width": "480",
+    "case": "自选移除-security",
+    "query": "自选移除",
+    "default": "股票",
+    "collections": [
+      {
+        "id": "main",
+        "name": "Main Portfolio",
+        "currency": "CNY"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "自选移除",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "ticker": "000001:SZSE",
+      "name": "自选移除",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "reload": {
+      "ticker": "000001:SZSE",
+      "name": "自选移除",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    }
+  },
+  {
+    "version": "new",
+    "mode": "RP",
+    "width": "480",
+    "case": "explicit",
+    "query": "remove from portfolio",
+    "default": "RP",
+    "collections": [
+      {
+        "id": "main",
+        "name": "Main Portfolio",
+        "currency": "CNY"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "portfolios": [],
+      "watchlists": [],
+      "positions": [],
+      "broker_contracts": [],
+      "custom": {},
+      "tags": [],
+      "ticker": "000001:SZSE",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "name": "平安银行",
+      "assetCategory": "EQUITY"
+    },
+    "reload": {
+      "portfolios": [],
+      "watchlists": [],
+      "positions": [],
+      "broker_contracts": [],
+      "custom": {},
+      "tags": [],
+      "ticker": "000001:SZSE",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "name": "平安银行",
+      "assetCategory": "EQUITY"
+    }
+  },
+  {
+    "version": "new",
+    "mode": "RW",
+    "width": "1280",
+    "case": "Remove Capital-active",
+    "query": "Remove Capital",
+    "default": "-",
+    "collections": [
+      {
+        "id": "watchlist",
+        "name": "Remove Capital"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "reload": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    }
+  },
+  {
+    "version": "new",
+    "mode": "RW",
+    "width": "1280",
+    "case": "Remove Capital-inactive",
+    "query": "Remove Capital",
+    "default": "-",
+    "collections": [
+      {
+        "id": "watchlist",
+        "name": "Watchlist"
+      },
+      {
+        "id": "other",
+        "name": "Remove Capital"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "reload": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    }
+  },
+  {
+    "version": "new",
+    "mode": "RW",
+    "width": "1280",
+    "case": "Remove Capital-security",
+    "query": "Remove Capital",
+    "default": "EQ",
+    "collections": [
+      {
+        "id": "watchlist",
+        "name": "Watchlist"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "Remove Capital",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "ticker": "000001:SZSE",
+      "name": "Remove Capital",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "reload": {
+      "ticker": "000001:SZSE",
+      "name": "Remove Capital",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    }
+  },
+  {
+    "version": "new",
+    "mode": "RW",
+    "width": "1280",
+    "case": "自选移除-active",
+    "query": "自选移除",
+    "default": "-",
+    "collections": [
+      {
+        "id": "watchlist",
+        "name": "自选移除"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "reload": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    }
+  },
+  {
+    "version": "new",
+    "mode": "RW",
+    "width": "1280",
+    "case": "自选移除-inactive",
+    "query": "自选移除",
+    "default": "-",
+    "collections": [
+      {
+        "id": "watchlist",
+        "name": "Watchlist"
+      },
+      {
+        "id": "other",
+        "name": "自选移除"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "reload": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    }
+  },
+  {
+    "version": "new",
+    "mode": "RW",
+    "width": "1280",
+    "case": "自选移除-security",
+    "query": "自选移除",
+    "default": "股票",
+    "collections": [
+      {
+        "id": "watchlist",
+        "name": "Watchlist"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "自选移除",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "ticker": "000001:SZSE",
+      "name": "自选移除",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "reload": {
+      "ticker": "000001:SZSE",
+      "name": "自选移除",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    }
+  },
+  {
+    "version": "new",
+    "mode": "RW",
+    "width": "1280",
+    "case": "explicit",
+    "query": "remove from watchlist",
+    "default": "RW",
+    "collections": [
+      {
+        "id": "watchlist",
+        "name": "Watchlist"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "portfolios": [],
+      "watchlists": [],
+      "positions": [],
+      "broker_contracts": [],
+      "custom": {},
+      "tags": [],
+      "ticker": "000001:SZSE",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "name": "平安银行",
+      "assetCategory": "EQUITY"
+    },
+    "reload": {
+      "portfolios": [],
+      "watchlists": [],
+      "positions": [],
+      "broker_contracts": [],
+      "custom": {},
+      "tags": [],
+      "ticker": "000001:SZSE",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "name": "平安银行",
+      "assetCategory": "EQUITY"
+    }
+  },
+  {
+    "version": "new",
+    "mode": "RW",
+    "width": "480",
+    "case": "Remove Capital-active",
+    "query": "Remove Capital",
+    "default": "-",
+    "collections": [
+      {
+        "id": "watchlist",
+        "name": "Remove Capital"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "reload": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    }
+  },
+  {
+    "version": "new",
+    "mode": "RW",
+    "width": "480",
+    "case": "Remove Capital-inactive",
+    "query": "Remove Capital",
+    "default": "-",
+    "collections": [
+      {
+        "id": "watchlist",
+        "name": "Watchlist"
+      },
+      {
+        "id": "other",
+        "name": "Remove Capital"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "reload": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    }
+  },
+  {
+    "version": "new",
+    "mode": "RW",
+    "width": "480",
+    "case": "Remove Capital-security",
+    "query": "Remove Capital",
+    "default": "EQ",
+    "collections": [
+      {
+        "id": "watchlist",
+        "name": "Watchlist"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "Remove Capital",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "ticker": "000001:SZSE",
+      "name": "Remove Capital",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "reload": {
+      "ticker": "000001:SZSE",
+      "name": "Remove Capital",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    }
+  },
+  {
+    "version": "new",
+    "mode": "RW",
+    "width": "480",
+    "case": "自选移除-active",
+    "query": "自选移除",
+    "default": "-",
+    "collections": [
+      {
+        "id": "watchlist",
+        "name": "自选移除"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "reload": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    }
+  },
+  {
+    "version": "new",
+    "mode": "RW",
+    "width": "480",
+    "case": "自选移除-inactive",
+    "query": "自选移除",
+    "default": "-",
+    "collections": [
+      {
+        "id": "watchlist",
+        "name": "Watchlist"
+      },
+      {
+        "id": "other",
+        "name": "自选移除"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "reload": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    }
+  },
+  {
+    "version": "new",
+    "mode": "RW",
+    "width": "480",
+    "case": "自选移除-security",
+    "query": "自选移除",
+    "default": "股票",
+    "collections": [
+      {
+        "id": "watchlist",
+        "name": "Watchlist"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "自选移除",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "ticker": "000001:SZSE",
+      "name": "自选移除",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "reload": {
+      "ticker": "000001:SZSE",
+      "name": "自选移除",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    }
+  },
+  {
+    "version": "new",
+    "mode": "RW",
+    "width": "480",
+    "case": "explicit",
+    "query": "remove from watchlist",
+    "default": "RW",
+    "collections": [
+      {
+        "id": "watchlist",
+        "name": "Watchlist"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "portfolios": [],
+      "watchlists": [],
+      "positions": [],
+      "broker_contracts": [],
+      "custom": {},
+      "tags": [],
+      "ticker": "000001:SZSE",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "name": "平安银行",
+      "assetCategory": "EQUITY"
+    },
+    "reload": {
+      "portfolios": [],
+      "watchlists": [],
+      "positions": [],
+      "broker_contracts": [],
+      "custom": {},
+      "tags": [],
+      "ticker": "000001:SZSE",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "name": "平安银行",
+      "assetCategory": "EQUITY"
+    }
+  },
+  {
+    "version": "old",
+    "mode": "RP",
+    "width": "1280",
+    "case": "Remove Capital-active",
+    "query": "Remove Capital",
+    "default": "RP",
+    "collections": [
+      {
+        "id": "main",
+        "name": "Remove Capital",
+        "currency": "CNY"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "portfolios": [],
+      "watchlists": [],
+      "positions": [],
+      "broker_contracts": [],
+      "custom": {},
+      "tags": [],
+      "ticker": "000001:SZSE",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "name": "平安银行",
+      "assetCategory": "EQUITY"
+    },
+    "reload": {
+      "portfolios": [],
+      "watchlists": [],
+      "positions": [],
+      "broker_contracts": [],
+      "custom": {},
+      "tags": [],
+      "ticker": "000001:SZSE",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "name": "平安银行",
+      "assetCategory": "EQUITY"
+    }
+  },
+  {
+    "version": "old",
+    "mode": "RP",
+    "width": "1280",
+    "case": "Remove Capital-inactive",
+    "query": "Remove Capital",
+    "default": "-",
+    "collections": [
+      {
+        "id": "main",
+        "name": "Main Portfolio",
+        "currency": "CNY"
+      },
+      {
+        "id": "other",
+        "name": "Remove Capital",
+        "currency": "CNY"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "reload": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    }
+  },
+  {
+    "version": "old",
+    "mode": "RP",
+    "width": "1280",
+    "case": "Remove Capital-security",
+    "query": "Remove Capital",
+    "default": "EQ",
+    "collections": [
+      {
+        "id": "main",
+        "name": "Main Portfolio",
+        "currency": "CNY"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "Remove Capital",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "ticker": "000001:SZSE",
+      "name": "Remove Capital",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "reload": {
+      "ticker": "000001:SZSE",
+      "name": "Remove Capital",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    }
+  },
+  {
+    "version": "old",
+    "mode": "RP",
+    "width": "1280",
+    "case": "自选移除-active",
+    "query": "自选移除",
+    "default": "AP",
+    "collections": [
+      {
+        "id": "main",
+        "name": "自选移除",
+        "currency": "CNY"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "reload": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    }
+  },
+  {
+    "version": "old",
+    "mode": "RP",
+    "width": "1280",
+    "case": "自选移除-inactive",
+    "query": "自选移除",
+    "default": "-",
+    "collections": [
+      {
+        "id": "main",
+        "name": "Main Portfolio",
+        "currency": "CNY"
+      },
+      {
+        "id": "other",
+        "name": "自选移除",
+        "currency": "CNY"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "reload": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    }
+  },
+  {
+    "version": "old",
+    "mode": "RP",
+    "width": "1280",
+    "case": "自选移除-security",
+    "query": "自选移除",
+    "default": "股票",
+    "collections": [
+      {
+        "id": "main",
+        "name": "Main Portfolio",
+        "currency": "CNY"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "自选移除",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "ticker": "000001:SZSE",
+      "name": "自选移除",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "reload": {
+      "ticker": "000001:SZSE",
+      "name": "自选移除",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    }
+  },
+  {
+    "version": "old",
+    "mode": "RP",
+    "width": "1280",
+    "case": "explicit",
+    "query": "remove from portfolio",
+    "default": "RP",
+    "collections": [
+      {
+        "id": "main",
+        "name": "Main Portfolio",
+        "currency": "CNY"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "portfolios": [],
+      "watchlists": [],
+      "positions": [],
+      "broker_contracts": [],
+      "custom": {},
+      "tags": [],
+      "ticker": "000001:SZSE",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "name": "平安银行",
+      "assetCategory": "EQUITY"
+    },
+    "reload": {
+      "portfolios": [],
+      "watchlists": [],
+      "positions": [],
+      "broker_contracts": [],
+      "custom": {},
+      "tags": [],
+      "ticker": "000001:SZSE",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "name": "平安银行",
+      "assetCategory": "EQUITY"
+    }
+  },
+  {
+    "version": "old",
+    "mode": "RP",
+    "width": "480",
+    "case": "Remove Capital-active",
+    "query": "Remove Capital",
+    "default": "RP",
+    "collections": [
+      {
+        "id": "main",
+        "name": "Remove Capital",
+        "currency": "CNY"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "portfolios": [],
+      "watchlists": [],
+      "positions": [],
+      "broker_contracts": [],
+      "custom": {},
+      "tags": [],
+      "ticker": "000001:SZSE",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "name": "平安银行",
+      "assetCategory": "EQUITY"
+    },
+    "reload": {
+      "portfolios": [],
+      "watchlists": [],
+      "positions": [],
+      "broker_contracts": [],
+      "custom": {},
+      "tags": [],
+      "ticker": "000001:SZSE",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "name": "平安银行",
+      "assetCategory": "EQUITY"
+    }
+  },
+  {
+    "version": "old",
+    "mode": "RP",
+    "width": "480",
+    "case": "Remove Capital-inactive",
+    "query": "Remove Capital",
+    "default": "-",
+    "collections": [
+      {
+        "id": "main",
+        "name": "Main Portfolio",
+        "currency": "CNY"
+      },
+      {
+        "id": "other",
+        "name": "Remove Capital",
+        "currency": "CNY"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "reload": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    }
+  },
+  {
+    "version": "old",
+    "mode": "RP",
+    "width": "480",
+    "case": "Remove Capital-security",
+    "query": "Remove Capital",
+    "default": "EQ",
+    "collections": [
+      {
+        "id": "main",
+        "name": "Main Portfolio",
+        "currency": "CNY"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "Remove Capital",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "ticker": "000001:SZSE",
+      "name": "Remove Capital",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "reload": {
+      "ticker": "000001:SZSE",
+      "name": "Remove Capital",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    }
+  },
+  {
+    "version": "old",
+    "mode": "RP",
+    "width": "480",
+    "case": "自选移除-active",
+    "query": "自选移除",
+    "default": "AP",
+    "collections": [
+      {
+        "id": "main",
+        "name": "自选移除",
+        "currency": "CNY"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "reload": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    }
+  },
+  {
+    "version": "old",
+    "mode": "RP",
+    "width": "480",
+    "case": "自选移除-inactive",
+    "query": "自选移除",
+    "default": "-",
+    "collections": [
+      {
+        "id": "main",
+        "name": "Main Portfolio",
+        "currency": "CNY"
+      },
+      {
+        "id": "other",
+        "name": "自选移除",
+        "currency": "CNY"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "reload": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    }
+  },
+  {
+    "version": "old",
+    "mode": "RP",
+    "width": "480",
+    "case": "自选移除-security",
+    "query": "自选移除",
+    "default": "股票",
+    "collections": [
+      {
+        "id": "main",
+        "name": "Main Portfolio",
+        "currency": "CNY"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "自选移除",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "ticker": "000001:SZSE",
+      "name": "自选移除",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "reload": {
+      "ticker": "000001:SZSE",
+      "name": "自选移除",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    }
+  },
+  {
+    "version": "old",
+    "mode": "RP",
+    "width": "480",
+    "case": "explicit",
+    "query": "remove from portfolio",
+    "default": "RP",
+    "collections": [
+      {
+        "id": "main",
+        "name": "Main Portfolio",
+        "currency": "CNY"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [],
+      "portfolios": [
+        "main"
+      ],
+      "positions": [
+        {
+          "portfolio": "main",
+          "shares": 10,
+          "avgCost": 3,
+          "currency": "CNY",
+          "broker": "manual"
+        }
+      ],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "portfolios": [],
+      "watchlists": [],
+      "positions": [],
+      "broker_contracts": [],
+      "custom": {},
+      "tags": [],
+      "ticker": "000001:SZSE",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "name": "平安银行",
+      "assetCategory": "EQUITY"
+    },
+    "reload": {
+      "portfolios": [],
+      "watchlists": [],
+      "positions": [],
+      "broker_contracts": [],
+      "custom": {},
+      "tags": [],
+      "ticker": "000001:SZSE",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "name": "平安银行",
+      "assetCategory": "EQUITY"
+    }
+  },
+  {
+    "version": "old",
+    "mode": "RW",
+    "width": "1280",
+    "case": "Remove Capital-active",
+    "query": "Remove Capital",
+    "default": "RW",
+    "collections": [
+      {
+        "id": "watchlist",
+        "name": "Remove Capital"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "portfolios": [],
+      "watchlists": [],
+      "positions": [],
+      "broker_contracts": [],
+      "custom": {},
+      "tags": [],
+      "ticker": "000001:SZSE",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "name": "平安银行",
+      "assetCategory": "EQUITY"
+    },
+    "reload": {
+      "portfolios": [],
+      "watchlists": [],
+      "positions": [],
+      "broker_contracts": [],
+      "custom": {},
+      "tags": [],
+      "ticker": "000001:SZSE",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "name": "平安银行",
+      "assetCategory": "EQUITY"
+    }
+  },
+  {
+    "version": "old",
+    "mode": "RW",
+    "width": "1280",
+    "case": "Remove Capital-inactive",
+    "query": "Remove Capital",
+    "default": "-",
+    "collections": [
+      {
+        "id": "watchlist",
+        "name": "Watchlist"
+      },
+      {
+        "id": "other",
+        "name": "Remove Capital"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "reload": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    }
+  },
+  {
+    "version": "old",
+    "mode": "RW",
+    "width": "1280",
+    "case": "Remove Capital-security",
+    "query": "Remove Capital",
+    "default": "EQ",
+    "collections": [
+      {
+        "id": "watchlist",
+        "name": "Watchlist"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "Remove Capital",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "ticker": "000001:SZSE",
+      "name": "Remove Capital",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "reload": {
+      "ticker": "000001:SZSE",
+      "name": "Remove Capital",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    }
+  },
+  {
+    "version": "old",
+    "mode": "RW",
+    "width": "1280",
+    "case": "自选移除-active",
+    "query": "自选移除",
+    "default": "RW",
+    "collections": [
+      {
+        "id": "watchlist",
+        "name": "自选移除"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "portfolios": [],
+      "watchlists": [],
+      "positions": [],
+      "broker_contracts": [],
+      "custom": {},
+      "tags": [],
+      "ticker": "000001:SZSE",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "name": "平安银行",
+      "assetCategory": "EQUITY"
+    },
+    "reload": {
+      "portfolios": [],
+      "watchlists": [],
+      "positions": [],
+      "broker_contracts": [],
+      "custom": {},
+      "tags": [],
+      "ticker": "000001:SZSE",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "name": "平安银行",
+      "assetCategory": "EQUITY"
+    }
+  },
+  {
+    "version": "old",
+    "mode": "RW",
+    "width": "1280",
+    "case": "自选移除-inactive",
+    "query": "自选移除",
+    "default": "-",
+    "collections": [
+      {
+        "id": "watchlist",
+        "name": "Watchlist"
+      },
+      {
+        "id": "other",
+        "name": "自选移除"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "reload": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    }
+  },
+  {
+    "version": "old",
+    "mode": "RW",
+    "width": "1280",
+    "case": "自选移除-security",
+    "query": "自选移除",
+    "default": "股票",
+    "collections": [
+      {
+        "id": "watchlist",
+        "name": "Watchlist"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "自选移除",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "ticker": "000001:SZSE",
+      "name": "自选移除",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "reload": {
+      "ticker": "000001:SZSE",
+      "name": "自选移除",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    }
+  },
+  {
+    "version": "old",
+    "mode": "RW",
+    "width": "1280",
+    "case": "explicit",
+    "query": "remove from watchlist",
+    "default": "RW",
+    "collections": [
+      {
+        "id": "watchlist",
+        "name": "Watchlist"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "portfolios": [],
+      "watchlists": [],
+      "positions": [],
+      "broker_contracts": [],
+      "custom": {},
+      "tags": [],
+      "ticker": "000001:SZSE",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "name": "平安银行",
+      "assetCategory": "EQUITY"
+    },
+    "reload": {
+      "portfolios": [],
+      "watchlists": [],
+      "positions": [],
+      "broker_contracts": [],
+      "custom": {},
+      "tags": [],
+      "ticker": "000001:SZSE",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "name": "平安银行",
+      "assetCategory": "EQUITY"
+    }
+  },
+  {
+    "version": "old",
+    "mode": "RW",
+    "width": "480",
+    "case": "Remove Capital-active",
+    "query": "Remove Capital",
+    "default": "RW",
+    "collections": [
+      {
+        "id": "watchlist",
+        "name": "Remove Capital"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "portfolios": [],
+      "watchlists": [],
+      "positions": [],
+      "broker_contracts": [],
+      "custom": {},
+      "tags": [],
+      "ticker": "000001:SZSE",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "name": "平安银行",
+      "assetCategory": "EQUITY"
+    },
+    "reload": {
+      "portfolios": [],
+      "watchlists": [],
+      "positions": [],
+      "broker_contracts": [],
+      "custom": {},
+      "tags": [],
+      "ticker": "000001:SZSE",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "name": "平安银行",
+      "assetCategory": "EQUITY"
+    }
+  },
+  {
+    "version": "old",
+    "mode": "RW",
+    "width": "480",
+    "case": "Remove Capital-inactive",
+    "query": "Remove Capital",
+    "default": "-",
+    "collections": [
+      {
+        "id": "watchlist",
+        "name": "Watchlist"
+      },
+      {
+        "id": "other",
+        "name": "Remove Capital"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "reload": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    }
+  },
+  {
+    "version": "old",
+    "mode": "RW",
+    "width": "480",
+    "case": "Remove Capital-security",
+    "query": "Remove Capital",
+    "default": "EQ",
+    "collections": [
+      {
+        "id": "watchlist",
+        "name": "Watchlist"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "Remove Capital",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "ticker": "000001:SZSE",
+      "name": "Remove Capital",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "reload": {
+      "ticker": "000001:SZSE",
+      "name": "Remove Capital",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    }
+  },
+  {
+    "version": "old",
+    "mode": "RW",
+    "width": "480",
+    "case": "自选移除-active",
+    "query": "自选移除",
+    "default": "RW",
+    "collections": [
+      {
+        "id": "watchlist",
+        "name": "自选移除"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "portfolios": [],
+      "watchlists": [],
+      "positions": [],
+      "broker_contracts": [],
+      "custom": {},
+      "tags": [],
+      "ticker": "000001:SZSE",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "name": "平安银行",
+      "assetCategory": "EQUITY"
+    },
+    "reload": {
+      "portfolios": [],
+      "watchlists": [],
+      "positions": [],
+      "broker_contracts": [],
+      "custom": {},
+      "tags": [],
+      "ticker": "000001:SZSE",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "name": "平安银行",
+      "assetCategory": "EQUITY"
+    }
+  },
+  {
+    "version": "old",
+    "mode": "RW",
+    "width": "480",
+    "case": "自选移除-inactive",
+    "query": "自选移除",
+    "default": "-",
+    "collections": [
+      {
+        "id": "watchlist",
+        "name": "Watchlist"
+      },
+      {
+        "id": "other",
+        "name": "自选移除"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "reload": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    }
+  },
+  {
+    "version": "old",
+    "mode": "RW",
+    "width": "480",
+    "case": "自选移除-security",
+    "query": "自选移除",
+    "default": "股票",
+    "collections": [
+      {
+        "id": "watchlist",
+        "name": "Watchlist"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "自选移除",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "ticker": "000001:SZSE",
+      "name": "自选移除",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "reload": {
+      "ticker": "000001:SZSE",
+      "name": "自选移除",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    }
+  },
+  {
+    "version": "old",
+    "mode": "RW",
+    "width": "480",
+    "case": "explicit",
+    "query": "remove from watchlist",
+    "default": "RW",
+    "collections": [
+      {
+        "id": "watchlist",
+        "name": "Watchlist"
+      }
+    ],
+    "before": {
+      "ticker": "000001:SZSE",
+      "name": "平安银行",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "assetCategory": "EQUITY",
+      "watchlists": [
+        "watchlist"
+      ],
+      "portfolios": [],
+      "positions": [],
+      "custom": {},
+      "tags": [],
+      "broker_contracts": []
+    },
+    "end": {
+      "portfolios": [],
+      "watchlists": [],
+      "positions": [],
+      "broker_contracts": [],
+      "custom": {},
+      "tags": [],
+      "ticker": "000001:SZSE",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "name": "平安银行",
+      "assetCategory": "EQUITY"
+    },
+    "reload": {
+      "portfolios": [],
+      "watchlists": [],
+      "positions": [],
+      "broker_contracts": [],
+      "custom": {},
+      "tags": [],
+      "ticker": "000001:SZSE",
+      "exchange": "SZSE",
+      "currency": "CNY",
+      "name": "平安银行",
+      "assetCategory": "EQUITY"
+    }
+  }
+]

@@ -1,0 +1,57 @@
+version,mode,width,case,query,default,membership_lost
+new,RP,1280,Remove Capital-active,Remove Capital,AP,False
+new,RP,1280,Remove Capital-inactive,Remove Capital,-,False
+new,RP,1280,Remove Capital-security,Remove Capital,EQ,False
+new,RP,1280,自选移除-active,自选移除,AP,False
+new,RP,1280,自选移除-inactive,自选移除,-,False
+new,RP,1280,自选移除-security,自选移除,股票,False
+new,RP,1280,explicit,remove from portfolio,RP,True
+new,RP,480,Remove Capital-active,Remove Capital,AP,False
+new,RP,480,Remove Capital-inactive,Remove Capital,-,False
+new,RP,480,Remove Capital-security,Remove Capital,EQ,False
+new,RP,480,自选移除-active,自选移除,AP,False
+new,RP,480,自选移除-inactive,自选移除,-,False
+new,RP,480,自选移除-security,自选移除,股票,False
+new,RP,480,explicit,remove from portfolio,RP,True
+new,RW,1280,Remove Capital-active,Remove Capital,-,False
+new,RW,1280,Remove Capital-inactive,Remove Capital,-,False
+new,RW,1280,Remove Capital-security,Remove Capital,EQ,False
+new,RW,1280,自选移除-active,自选移除,-,False
+new,RW,1280,自选移除-inactive,自选移除,-,False
+new,RW,1280,自选移除-security,自选移除,股票,False
+new,RW,1280,explicit,remove from watchlist,RW,True
+new,RW,480,Remove Capital-active,Remove Capital,-,False
+new,RW,480,Remove Capital-inactive,Remove Capital,-,False
+new,RW,480,Remove Capital-security,Remove Capital,EQ,False
+new,RW,480,自选移除-active,自选移除,-,False
+new,RW,480,自选移除-inactive,自选移除,-,False
+new,RW,480,自选移除-security,自选移除,股票,False
+new,RW,480,explicit,remove from watchlist,RW,True
+old,RP,1280,Remove Capital-active,Remove Capital,RP,True
+old,RP,1280,Remove Capital-inactive,Remove Capital,-,False
+old,RP,1280,Remove Capital-security,Remove Capital,EQ,False
+old,RP,1280,自选移除-active,自选移除,AP,False
+old,RP,1280,自选移除-inactive,自选移除,-,False
+old,RP,1280,自选移除-security,自选移除,股票,False
+old,RP,1280,explicit,remove from portfolio,RP,True
+old,RP,480,Remove Capital-active,Remove Capital,RP,True
+old,RP,480,Remove Capital-inactive,Remove Capital,-,False
+old,RP,480,Remove Capital-security,Remove Capital,EQ,False
+old,RP,480,自选移除-active,自选移除,AP,False
+old,RP,480,自选移除-inactive,自选移除,-,False
+old,RP,480,自选移除-security,自选移除,股票,False
+old,RP,480,explicit,remove from portfolio,RP,True
+old,RW,1280,Remove Capital-active,Remove Capital,RW,True
+old,RW,1280,Remove Capital-inactive,Remove Capital,-,False
+old,RW,1280,Remove Capital-security,Remove Capital,EQ,False
+old,RW,1280,自选移除-active,自选移除,RW,True
+old,RW,1280,自选移除-inactive,自选移除,-,False
+old,RW,1280,自选移除-security,自选移除,股票,False
+old,RW,1280,explicit,remove from watchlist,RW,True
+old,RW,480,Remove Capital-active,Remove Capital,RW,True
+old,RW,480,Remove Capital-inactive,Remove Capital,-,False
+old,RW,480,Remove Capital-security,Remove Capital,EQ,False
+old,RW,480,自选移除-active,自选移除,RW,True
+old,RW,480,自选移除-inactive,自选移除,-,False
+old,RW,480,自选移除-security,自选移除,股票,False
+old,RW,480,explicit,remove from watchlist,RW,True

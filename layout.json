@@ -1,0 +1,90 @@
+{
+  "panes": {
+    "watch": {
+      "dockRoot": {
+        "kind": "pane",
+        "instanceId": "test-watch"
+      },
+      "instances": [
+        {
+          "binding": {
+            "kind": "none"
+          },
+          "params": {
+            "collectionId": "watchlist"
+          },
+          "settings": {
+            "columnIds": [
+              "ticker",
+              "price",
+              "change_pct",
+              "market_cap",
+              "pe",
+              "forward_pe",
+              "as_of",
+              "sparkline",
+              "shares",
+              "avg_cost",
+              "cost_basis",
+              "mkt_value",
+              "day_pnl",
+              "pnl",
+              "pnl_pct"
+            ],
+            "collectionScope": "all",
+            "visibleCollectionIds": [],
+            "viewMode": "table",
+            "nameDisplay": "auto"
+          },
+          "paneId": "portfolio-list",
+          "instanceId": "test-watch"
+        }
+      ],
+      "floating": [],
+      "detached": []
+    },
+    "book": {
+      "dockRoot": {
+        "kind": "pane",
+        "instanceId": "test-book"
+      },
+      "instances": [
+        {
+          "binding": {
+            "kind": "none"
+          },
+          "params": {
+            "collectionId": "main"
+          },
+          "settings": {
+            "columnIds": [
+              "ticker",
+              "price",
+              "change_pct",
+              "market_cap",
+              "pe",
+              "forward_pe",
+              "as_of",
+              "sparkline",
+              "shares",
+              "avg_cost",
+              "cost_basis",
+              "mkt_value",
+              "day_pnl",
+              "pnl",
+              "pnl_pct"
+            ],
+            "collectionScope": "all",
+            "visibleCollectionIds": [],
+            "viewMode": "table",
+            "nameDisplay": "auto"
+          },
+          "paneId": "portfolio-list",
+          "instanceId": "test-book"
+        }
+      ],
+      "floating": [],
+      "detached": []
+    }
+  }
+}
